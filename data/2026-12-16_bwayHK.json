@@ -1,5 +1,5 @@
 {
-    "scraped_at": "2026-12-16T16:14:17.266550",
+    "scraped_at": "2026-12-16T23:11:56.503653",
     "total_movies": 123,
     "movies": [
         {
@@ -88,12 +88,12 @@
                 "poster_url": "https://www.cinema.com.hk/revamp/html/images/movie/programBE_84c63a37-8085-4dcc-90c4-4de5abdd95a4.jpg"
             },
             "performance_stats": {
-                "total_shows": 191,
-                "total_seats": 22613,
-                "tickets_sold": 1707,
-                "unsold_seats": 20906,
+                "total_shows": 195,
+                "total_seats": 23021,
+                "tickets_sold": 1731,
+                "unsold_seats": 21290,
                 "occupancy_rate": "7.5%",
-                "total_revenue_hkd": 254810
+                "total_revenue_hkd": 258300
             },
             "shows": [
                 {
@@ -275,8 +275,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 39,
-                    "avaliable": 90
+                    "sold": 40,
+                    "avaliable": 89
                 },
                 {
                     "id": 199741,
@@ -885,8 +885,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 8,
-                    "avaliable": 139
+                    "sold": 10,
+                    "avaliable": 137
                 },
                 {
                     "id": 202756,
@@ -1351,8 +1351,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 7,
-                    "avaliable": 140
+                    "sold": 9,
+                    "avaliable": 138
                 },
                 {
                     "id": 202757,
@@ -1607,8 +1607,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 43,
-                    "avaliable": 55
+                    "sold": 47,
+                    "avaliable": 51
                 },
                 {
                     "id": 200006,
@@ -1733,8 +1733,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 1,
-                    "avaliable": 69
+                    "sold": 3,
+                    "avaliable": 67
                 },
                 {
                     "id": 202758,
@@ -3247,8 +3247,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 0,
-                    "avaliable": 191
+                    "sold": 2,
+                    "avaliable": 189
                 },
                 {
                     "id": 200080,
@@ -3417,8 +3417,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 13,
-                    "avaliable": 89
+                    "sold": 15,
+                    "avaliable": 87
                 },
                 {
                     "id": 202846,
@@ -3543,8 +3543,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 60,
-                    "avaliable": 38
+                    "sold": 62,
+                    "avaliable": 36
                 },
                 {
                     "id": 200081,
@@ -4016,8 +4016,53 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 18,
-                    "avaliable": 129
+                    "sold": 20,
+                    "avaliable": 127
+                },
+                {
+                    "id": 203224,
+                    "freeSeating": false,
+                    "published": true,
+                    "hold": false,
+                    "publishTime": null,
+                    "date": "2026-12-19T00:00:00.000Z",
+                    "time": "2026-12-19T02:10:00.000Z",
+                    "price": 105,
+                    "fbPrice": 0,
+                    "tags": [
+                        "é ­å ´",
+                        "æ©å ´"
+                    ],
+                    "useManualTags": false,
+                    "manualTags": [],
+                    "seats": 102,
+                    "seatsHold": 8,
+                    "house": {
+                        "id": 78
+                    },
+                    "site": {
+                        "id": 6
+                    },
+                    "movie": {
+                        "id": 1587,
+                        "extId": "",
+                        "seq": -98,
+                        "subseq": 0,
+                        "category": "IIA",
+                        "category2": null,
+                        "dialect": "English",
+                        "dialect_lang": "{\"en\":\"English\",\"zh_hk\":\"è±æ\"}",
+                        "attr1": null,
+                        "attr2": null,
+                        "attr3": null,
+                        "attr4": null,
+                        "attr5": null,
+                        "note": null,
+                        "parent": null
+                    },
+                    "note": null,
+                    "sold": 0,
+                    "avaliable": 102
                 },
                 {
                     "id": 202908,
@@ -4335,6 +4380,48 @@
                     "avaliable": 113
                 },
                 {
+                    "id": 203225,
+                    "freeSeating": false,
+                    "published": true,
+                    "hold": false,
+                    "publishTime": null,
+                    "date": "2026-12-19T00:00:00.000Z",
+                    "time": "2026-12-19T05:00:00.000Z",
+                    "price": 135,
+                    "fbPrice": 0,
+                    "tags": [],
+                    "useManualTags": false,
+                    "manualTags": [],
+                    "seats": 102,
+                    "seatsHold": 8,
+                    "house": {
+                        "id": 78
+                    },
+                    "site": {
+                        "id": 6
+                    },
+                    "movie": {
+                        "id": 1587,
+                        "extId": "",
+                        "seq": -98,
+                        "subseq": 0,
+                        "category": "IIA",
+                        "category2": null,
+                        "dialect": "English",
+                        "dialect_lang": "{\"en\":\"English\",\"zh_hk\":\"è±æ\"}",
+                        "attr1": null,
+                        "attr2": null,
+                        "attr3": null,
+                        "attr4": null,
+                        "attr5": null,
+                        "note": null,
+                        "parent": null
+                    },
+                    "note": null,
+                    "sold": 0,
+                    "avaliable": 102
+                },
+                {
                     "id": 203111,
                     "freeSeating": false,
                     "published": true,
@@ -4501,8 +4588,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 18,
-                    "avaliable": 81
+                    "sold": 19,
+                    "avaliable": 80
                 },
                 {
                     "id": 200033,
@@ -4585,8 +4672,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 9,
-                    "avaliable": 182
+                    "sold": 11,
+                    "avaliable": 180
                 },
                 {
                     "id": 202900,
@@ -6354,8 +6441,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 34,
-                    "avaliable": 81
+                    "sold": 36,
+                    "avaliable": 79
                 },
                 {
                     "id": 203179,
@@ -6526,6 +6613,48 @@
                     "note": null,
                     "sold": 0,
                     "avaliable": 117
+                },
+                {
+                    "id": 203210,
+                    "freeSeating": false,
+                    "published": true,
+                    "hold": false,
+                    "publishTime": null,
+                    "date": "2026-12-20T00:00:00.000Z",
+                    "time": "2026-12-20T10:40:00.000Z",
+                    "price": 135,
+                    "fbPrice": 0,
+                    "tags": [],
+                    "useManualTags": false,
+                    "manualTags": [],
+                    "seats": 102,
+                    "seatsHold": 8,
+                    "house": {
+                        "id": 78
+                    },
+                    "site": {
+                        "id": 6
+                    },
+                    "movie": {
+                        "id": 1587,
+                        "extId": "",
+                        "seq": -98,
+                        "subseq": 0,
+                        "category": "IIA",
+                        "category2": null,
+                        "dialect": "English",
+                        "dialect_lang": "{\"en\":\"English\",\"zh_hk\":\"è±æ\"}",
+                        "attr1": null,
+                        "attr2": null,
+                        "attr3": null,
+                        "attr4": null,
+                        "attr5": null,
+                        "note": null,
+                        "parent": null
+                    },
+                    "note": null,
+                    "sold": 0,
+                    "avaliable": 102
                 },
                 {
                     "id": 203180,
@@ -6780,6 +6909,48 @@
                     "note": null,
                     "sold": 4,
                     "avaliable": 187
+                },
+                {
+                    "id": 203211,
+                    "freeSeating": false,
+                    "published": true,
+                    "hold": false,
+                    "publishTime": null,
+                    "date": "2026-12-20T00:00:00.000Z",
+                    "time": "2026-12-20T13:30:00.000Z",
+                    "price": 135,
+                    "fbPrice": 0,
+                    "tags": [],
+                    "useManualTags": false,
+                    "manualTags": [],
+                    "seats": 102,
+                    "seatsHold": 8,
+                    "house": {
+                        "id": 78
+                    },
+                    "site": {
+                        "id": 6
+                    },
+                    "movie": {
+                        "id": 1587,
+                        "extId": "",
+                        "seq": -98,
+                        "subseq": 0,
+                        "category": "IIA",
+                        "category2": null,
+                        "dialect": "English",
+                        "dialect_lang": "{\"en\":\"English\",\"zh_hk\":\"è±æ\"}",
+                        "attr1": null,
+                        "attr2": null,
+                        "attr3": null,
+                        "attr4": null,
+                        "attr5": null,
+                        "note": null,
+                        "parent": null
+                    },
+                    "note": null,
+                    "sold": 0,
+                    "avaliable": 102
                 },
                 {
                     "id": 200047,
@@ -8429,10 +8600,10 @@
             "performance_stats": {
                 "total_shows": 129,
                 "total_seats": 43852,
-                "tickets_sold": 3154,
-                "unsold_seats": 40698,
-                "occupancy_rate": "7.2%",
-                "total_revenue_hkd": 578150
+                "tickets_sold": 3230,
+                "unsold_seats": 40622,
+                "occupancy_rate": "7.4%",
+                "total_revenue_hkd": 592290
             },
             "shows": [
                 {
@@ -8476,8 +8647,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 43,
-                    "avaliable": 225
+                    "sold": 44,
+                    "avaliable": 224
                 },
                 {
                     "id": 186474,
@@ -8520,8 +8691,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 42,
-                    "avaliable": 371
+                    "sold": 43,
+                    "avaliable": 370
                 },
                 {
                     "id": 186439,
@@ -8562,8 +8733,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 42,
-                    "avaliable": 226
+                    "sold": 48,
+                    "avaliable": 220
                 },
                 {
                     "id": 186475,
@@ -8604,8 +8775,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 20,
-                    "avaliable": 393
+                    "sold": 25,
+                    "avaliable": 388
                 },
                 {
                     "id": 186440,
@@ -8688,8 +8859,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 25,
-                    "avaliable": 388
+                    "sold": 26,
+                    "avaliable": 387
                 },
                 {
                     "id": 186441,
@@ -8730,8 +8901,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 134,
-                    "avaliable": 134
+                    "sold": 139,
+                    "avaliable": 129
                 },
                 {
                     "id": 186477,
@@ -8772,8 +8943,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 96,
-                    "avaliable": 317
+                    "sold": 100,
+                    "avaliable": 313
                 },
                 {
                     "id": 186442,
@@ -8814,8 +8985,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 54,
-                    "avaliable": 214
+                    "sold": 56,
+                    "avaliable": 212
                 },
                 {
                     "id": 186478,
@@ -8944,8 +9115,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 35,
-                    "avaliable": 378
+                    "sold": 36,
+                    "avaliable": 377
                 },
                 {
                     "id": 186444,
@@ -8986,8 +9157,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 45,
-                    "avaliable": 223
+                    "sold": 47,
+                    "avaliable": 221
                 },
                 {
                     "id": 186500,
@@ -9070,8 +9241,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 53,
-                    "avaliable": 215
+                    "sold": 56,
+                    "avaliable": 212
                 },
                 {
                     "id": 186501,
@@ -9112,8 +9283,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 16,
-                    "avaliable": 397
+                    "sold": 17,
+                    "avaliable": 396
                 },
                 {
                     "id": 186446,
@@ -9196,8 +9367,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 101,
-                    "avaliable": 167
+                    "sold": 105,
+                    "avaliable": 163
                 },
                 {
                     "id": 186502,
@@ -9368,8 +9539,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 97,
-                    "avaliable": 171
+                    "sold": 100,
+                    "avaliable": 168
                 },
                 {
                     "id": 186480,
@@ -9452,8 +9623,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 115,
-                    "avaliable": 153
+                    "sold": 117,
+                    "avaliable": 151
                 },
                 {
                     "id": 186481,
@@ -9494,8 +9665,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 102,
-                    "avaliable": 311
+                    "sold": 104,
+                    "avaliable": 309
                 },
                 {
                     "id": 186451,
@@ -9662,8 +9833,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 46,
-                    "avaliable": 367
+                    "sold": 47,
+                    "avaliable": 366
                 },
                 {
                     "id": 186453,
@@ -9706,8 +9877,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 82,
-                    "avaliable": 186
+                    "sold": 86,
+                    "avaliable": 182
                 },
                 {
                     "id": 186484,
@@ -9834,8 +10005,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 66,
-                    "avaliable": 347
+                    "sold": 70,
+                    "avaliable": 343
                 },
                 {
                     "id": 186455,
@@ -9960,8 +10131,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 54,
-                    "avaliable": 214
+                    "sold": 58,
+                    "avaliable": 210
                 },
                 {
                     "id": 186487,
@@ -10002,8 +10173,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 42,
-                    "avaliable": 371
+                    "sold": 46,
+                    "avaliable": 367
                 },
                 {
                     "id": 186457,
@@ -10174,8 +10345,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 8,
-                    "avaliable": 405
+                    "sold": 9,
+                    "avaliable": 404
                 },
                 {
                     "id": 186459,
@@ -10640,8 +10811,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 10,
-                    "avaliable": 258
+                    "sold": 11,
+                    "avaliable": 257
                 },
                 {
                     "id": 186495,
@@ -11274,8 +11445,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 37,
-                    "avaliable": 231
+                    "sold": 40,
+                    "avaliable": 228
                 },
                 {
                     "id": 191561,
@@ -11358,8 +11529,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 0,
-                    "avaliable": 268
+                    "sold": 2,
+                    "avaliable": 266
                 },
                 {
                     "id": 191562,
@@ -11826,8 +11997,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 15,
-                    "avaliable": 398
+                    "sold": 16,
+                    "avaliable": 397
                 },
                 {
                     "id": 191602,
@@ -12038,8 +12209,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 25,
-                    "avaliable": 243
+                    "sold": 27,
+                    "avaliable": 241
                 },
                 {
                     "id": 191570,
@@ -12378,8 +12549,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 6,
-                    "avaliable": 262
+                    "sold": 8,
+                    "avaliable": 260
                 },
                 {
                     "id": 191574,
@@ -12420,8 +12591,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 8,
-                    "avaliable": 405
+                    "sold": 10,
+                    "avaliable": 403
                 },
                 {
                     "id": 191609,
@@ -12970,8 +13141,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 9,
-                    "avaliable": 259
+                    "sold": 11,
+                    "avaliable": 257
                 },
                 {
                     "id": 191616,
@@ -13997,10 +14168,10 @@
             "performance_stats": {
                 "total_shows": 5,
                 "total_seats": 398,
-                "tickets_sold": 26,
-                "unsold_seats": 372,
-                "occupancy_rate": "6.5%",
-                "total_revenue_hkd": 5360
+                "tickets_sold": 27,
+                "unsold_seats": 371,
+                "occupancy_rate": "6.8%",
+                "total_revenue_hkd": 5555
             },
             "shows": [
                 {
@@ -14126,8 +14297,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 4,
-                    "avaliable": 48
+                    "sold": 5,
+                    "avaliable": 47
                 },
                 {
                     "id": 202906,
@@ -14533,250 +14704,14 @@
                 "poster_url": "https://www.cinema.com.hk/revamp/html/images/movie/programVF_ce35ba2a-d833-4b32-befb-ba6bbcc5272b.jpg"
             },
             "performance_stats": {
-                "total_shows": 1326,
-                "total_seats": 208984,
-                "tickets_sold": 22032,
-                "unsold_seats": 186952,
+                "total_shows": 1343,
+                "total_seats": 210550,
+                "tickets_sold": 22086,
+                "unsold_seats": 188464,
                 "occupancy_rate": "10.5%",
-                "total_revenue_hkd": 3308280
+                "total_revenue_hkd": 3321920
             },
             "shows": [
-                {
-                    "id": 196008,
-                    "freeSeating": false,
-                    "published": true,
-                    "hold": false,
-                    "publishTime": "2026-12-01T08:00:00.000Z",
-                    "date": "2026-12-16T00:00:00.000Z",
-                    "time": "2026-12-16T16:30:00.000Z",
-                    "price": 125,
-                    "fbPrice": 0,
-                    "tags": [
-                        "åå¤å ´",
-                        "ç¡è´åµ"
-                    ],
-                    "useManualTags": true,
-                    "manualTags": [
-                        "åå¤å ´",
-                        "ç¡è´åµ"
-                    ],
-                    "seats": 260,
-                    "seatsHold": 18,
-                    "house": {
-                        "id": 100
-                    },
-                    "site": {
-                        "id": 9
-                    },
-                    "movie": {
-                        "id": 1659,
-                        "extId": "",
-                        "seq": -80,
-                        "subseq": 0,
-                        "category": "IIA",
-                        "category2": null,
-                        "dialect": "English",
-                        "dialect_lang": "{\"en\":\"English\",\"zh_hk\":\"è±æ\"}",
-                        "attr1": null,
-                        "attr2": null,
-                        "attr3": null,
-                        "attr4": null,
-                        "attr5": null,
-                        "note": null,
-                        "parent": null
-                    },
-                    "note": null,
-                    "sold": 94,
-                    "avaliable": 166
-                },
-                {
-                    "id": 202732,
-                    "freeSeating": false,
-                    "published": true,
-                    "hold": false,
-                    "publishTime": null,
-                    "date": "2026-12-16T00:00:00.000Z",
-                    "time": "2026-12-16T16:35:00.000Z",
-                    "price": 125,
-                    "fbPrice": 0,
-                    "tags": [
-                        "åå¤å ´"
-                    ],
-                    "useManualTags": true,
-                    "manualTags": [
-                        "åå¤å ´"
-                    ],
-                    "seats": 70,
-                    "seatsHold": 0,
-                    "house": {
-                        "id": 98
-                    },
-                    "site": {
-                        "id": 9
-                    },
-                    "movie": {
-                        "id": 1659,
-                        "extId": "",
-                        "seq": -80,
-                        "subseq": 0,
-                        "category": "IIA",
-                        "category2": null,
-                        "dialect": "English",
-                        "dialect_lang": "{\"en\":\"English\",\"zh_hk\":\"è±æ\"}",
-                        "attr1": null,
-                        "attr2": null,
-                        "attr3": null,
-                        "attr4": null,
-                        "attr5": null,
-                        "note": null,
-                        "parent": null
-                    },
-                    "note": null,
-                    "sold": 21,
-                    "avaliable": 49
-                },
-                {
-                    "id": 202683,
-                    "freeSeating": false,
-                    "published": true,
-                    "hold": false,
-                    "publishTime": null,
-                    "date": "2026-12-16T00:00:00.000Z",
-                    "time": "2026-12-16T16:40:00.000Z",
-                    "price": 135,
-                    "fbPrice": 0,
-                    "tags": [
-                        "åå¤å ´",
-                        "ç¡è´å¸"
-                    ],
-                    "useManualTags": true,
-                    "manualTags": [
-                        "åå¤å ´",
-                        "ç¡è´å¸"
-                    ],
-                    "seats": 191,
-                    "seatsHold": 0,
-                    "house": {
-                        "id": 117
-                    },
-                    "site": {
-                        "id": 3
-                    },
-                    "movie": {
-                        "id": 1659,
-                        "extId": "",
-                        "seq": -80,
-                        "subseq": 0,
-                        "category": "IIA",
-                        "category2": null,
-                        "dialect": "English",
-                        "dialect_lang": "{\"en\":\"English\",\"zh_hk\":\"è±æ\"}",
-                        "attr1": null,
-                        "attr2": null,
-                        "attr3": null,
-                        "attr4": null,
-                        "attr5": null,
-                        "note": null,
-                        "parent": null
-                    },
-                    "note": null,
-                    "sold": 47,
-                    "avaliable": 144
-                },
-                {
-                    "id": 202725,
-                    "freeSeating": false,
-                    "published": true,
-                    "hold": false,
-                    "publishTime": null,
-                    "date": "2026-12-16T00:00:00.000Z",
-                    "time": "2026-12-16T16:40:00.000Z",
-                    "price": 125,
-                    "fbPrice": 0,
-                    "tags": [
-                        "åå¤å ´"
-                    ],
-                    "useManualTags": true,
-                    "manualTags": [
-                        "åå¤å ´"
-                    ],
-                    "seats": 260,
-                    "seatsHold": 14,
-                    "house": {
-                        "id": 99
-                    },
-                    "site": {
-                        "id": 9
-                    },
-                    "movie": {
-                        "id": 1659,
-                        "extId": "",
-                        "seq": -80,
-                        "subseq": 0,
-                        "category": "IIA",
-                        "category2": null,
-                        "dialect": "English",
-                        "dialect_lang": "{\"en\":\"English\",\"zh_hk\":\"è±æ\"}",
-                        "attr1": null,
-                        "attr2": null,
-                        "attr3": null,
-                        "attr4": null,
-                        "attr5": null,
-                        "note": null,
-                        "parent": null
-                    },
-                    "note": null,
-                    "sold": 40,
-                    "avaliable": 220
-                },
-                {
-                    "id": 202682,
-                    "freeSeating": false,
-                    "published": true,
-                    "hold": false,
-                    "publishTime": null,
-                    "date": "2026-12-16T00:00:00.000Z",
-                    "time": "2026-12-16T17:00:00.000Z",
-                    "price": 135,
-                    "fbPrice": 0,
-                    "tags": [
-                        "åå¤å ´",
-                        "ç¡è´å¸"
-                    ],
-                    "useManualTags": true,
-                    "manualTags": [
-                        "åå¤å ´",
-                        "ç¡è´å¸"
-                    ],
-                    "seats": 197,
-                    "seatsHold": 0,
-                    "house": {
-                        "id": 115
-                    },
-                    "site": {
-                        "id": 3
-                    },
-                    "movie": {
-                        "id": 1659,
-                        "extId": "",
-                        "seq": -80,
-                        "subseq": 0,
-                        "category": "IIA",
-                        "category2": null,
-                        "dialect": "English",
-                        "dialect_lang": "{\"en\":\"English\",\"zh_hk\":\"è±æ\"}",
-                        "attr1": null,
-                        "attr2": null,
-                        "attr3": null,
-                        "attr4": null,
-                        "attr5": null,
-                        "note": null,
-                        "parent": null
-                    },
-                    "note": null,
-                    "sold": 37,
-                    "avaliable": 160
-                },
                 {
                     "id": 196170,
                     "freeSeating": false,
@@ -14821,8 +14756,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 24,
-                    "avaliable": 156
+                    "sold": 26,
+                    "avaliable": 154
                 },
                 {
                     "id": 202727,
@@ -14867,8 +14802,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 10,
-                    "avaliable": 182
+                    "sold": 12,
+                    "avaliable": 180
                 },
                 {
                     "id": 199659,
@@ -15003,8 +14938,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 21,
-                    "avaliable": 60
+                    "sold": 23,
+                    "avaliable": 58
                 },
                 {
                     "id": 202742,
@@ -15141,8 +15076,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 96,
-                    "avaliable": 177
+                    "sold": 98,
+                    "avaliable": 175
                 },
                 {
                     "id": 196080,
@@ -15186,8 +15121,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 55,
-                    "avaliable": 105
+                    "sold": 57,
+                    "avaliable": 103
                 },
                 {
                     "id": 195705,
@@ -15415,8 +15350,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 18,
-                    "avaliable": 101
+                    "sold": 19,
+                    "avaliable": 100
                 },
                 {
                     "id": 195690,
@@ -15738,8 +15673,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 51,
-                    "avaliable": 109
+                    "sold": 53,
+                    "avaliable": 107
                 },
                 {
                     "id": 199829,
@@ -15835,8 +15770,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 5,
-                    "avaliable": 125
+                    "sold": 7,
+                    "avaliable": 123
                 },
                 {
                     "id": 199466,
@@ -16061,8 +15996,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 23,
-                    "avaliable": 80
+                    "sold": 25,
+                    "avaliable": 78
                 },
                 {
                     "id": 202644,
@@ -16435,8 +16370,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 15,
-                    "avaliable": 101
+                    "sold": 17,
+                    "avaliable": 99
                 },
                 {
                     "id": 202299,
@@ -16481,8 +16416,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 22,
-                    "avaliable": 86
+                    "sold": 23,
+                    "avaliable": 85
                 },
                 {
                     "id": 196171,
@@ -16527,8 +16462,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 13,
-                    "avaliable": 167
+                    "sold": 15,
+                    "avaliable": 165
                 },
                 {
                     "id": 201438,
@@ -16663,8 +16598,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 8,
-                    "avaliable": 121
+                    "sold": 9,
+                    "avaliable": 120
                 },
                 {
                     "id": 199918,
@@ -16798,8 +16733,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 20,
-                    "avaliable": 88
+                    "sold": 22,
+                    "avaliable": 86
                 },
                 {
                     "id": 202658,
@@ -17108,8 +17043,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 20,
-                    "avaliable": 78
+                    "sold": 22,
+                    "avaliable": 76
                 },
                 {
                     "id": 202834,
@@ -17376,8 +17311,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 40,
-                    "avaliable": 106
+                    "sold": 41,
+                    "avaliable": 105
                 },
                 {
                     "id": 195813,
@@ -17421,8 +17356,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 26,
-                    "avaliable": 159
+                    "sold": 28,
+                    "avaliable": 157
                 },
                 {
                     "id": 201435,
@@ -17466,8 +17401,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 6,
-                    "avaliable": 245
+                    "sold": 7,
+                    "avaliable": 244
                 },
                 {
                     "id": 195691,
@@ -17823,8 +17758,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 8,
-                    "avaliable": 243
+                    "sold": 9,
+                    "avaliable": 242
                 },
                 {
                     "id": 196028,
@@ -18079,8 +18014,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 8,
-                    "avaliable": 15
+                    "sold": 10,
+                    "avaliable": 13
                 },
                 {
                     "id": 202762,
@@ -18166,8 +18101,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 14,
-                    "avaliable": 89
+                    "sold": 17,
+                    "avaliable": 86
                 },
                 {
                     "id": 199924,
@@ -18428,8 +18363,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 19,
-                    "avaliable": 94
+                    "sold": 20,
+                    "avaliable": 93
                 },
                 {
                     "id": 202664,
@@ -18470,8 +18405,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 2,
-                    "avaliable": 85
+                    "sold": 4,
+                    "avaliable": 83
                 },
                 {
                     "id": 202696,
@@ -18690,8 +18625,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 17,
-                    "avaliable": 91
+                    "sold": 19,
+                    "avaliable": 89
                 },
                 {
                     "id": 199661,
@@ -18820,8 +18755,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 7,
-                    "avaliable": 253
+                    "sold": 9,
+                    "avaliable": 251
                 },
                 {
                     "id": 199751,
@@ -18906,8 +18841,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 18,
-                    "avaliable": 90
+                    "sold": 20,
+                    "avaliable": 88
                 },
                 {
                     "id": 202659,
@@ -18948,8 +18883,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 3,
-                    "avaliable": 113
+                    "sold": 7,
+                    "avaliable": 109
                 },
                 {
                     "id": 202863,
@@ -19333,8 +19268,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 43,
-                    "avaliable": 117
+                    "sold": 45,
+                    "avaliable": 115
                 },
                 {
                     "id": 195351,
@@ -19420,8 +19355,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 24,
-                    "avaliable": 122
+                    "sold": 25,
+                    "avaliable": 121
                 },
                 {
                     "id": 195814,
@@ -19639,8 +19574,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 11,
-                    "avaliable": 82
+                    "sold": 15,
+                    "avaliable": 78
                 },
                 {
                     "id": 202750,
@@ -19728,8 +19663,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 9,
-                    "avaliable": 110
+                    "sold": 10,
+                    "avaliable": 109
                 },
                 {
                     "id": 202859,
@@ -19901,8 +19836,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 10,
-                    "avaliable": 89
+                    "sold": 14,
+                    "avaliable": 85
                 },
                 {
                     "id": 195893,
@@ -19989,8 +19924,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 11,
-                    "avaliable": 249
+                    "sold": 13,
+                    "avaliable": 247
                 },
                 {
                     "id": 196077,
@@ -20159,8 +20094,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 10,
-                    "avaliable": 13
+                    "sold": 12,
+                    "avaliable": 11
                 },
                 {
                     "id": 202763,
@@ -20333,8 +20268,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 15,
-                    "avaliable": 88
+                    "sold": 20,
+                    "avaliable": 83
                 },
                 {
                     "id": 202646,
@@ -20466,8 +20401,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 4,
-                    "avaliable": 90
+                    "sold": 6,
+                    "avaliable": 88
                 },
                 {
                     "id": 200009,
@@ -20770,8 +20705,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 24,
-                    "avaliable": 84
+                    "sold": 26,
+                    "avaliable": 82
                 },
                 {
                     "id": 199662,
@@ -20944,8 +20879,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 22,
-                    "avaliable": 175
+                    "sold": 24,
+                    "avaliable": 173
                 },
                 {
                     "id": 202864,
@@ -21028,8 +20963,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 0,
-                    "avaliable": 74
+                    "sold": 2,
+                    "avaliable": 72
                 },
                 {
                     "id": 202619,
@@ -21114,8 +21049,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 5,
-                    "avaliable": 52
+                    "sold": 7,
+                    "avaliable": 50
                 },
                 {
                     "id": 199496,
@@ -21201,8 +21136,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 58,
-                    "avaliable": 61
+                    "sold": 59,
+                    "avaliable": 60
                 },
                 {
                     "id": 202710,
@@ -21245,8 +21180,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 29,
-                    "avaliable": 59
+                    "sold": 30,
+                    "avaliable": 58
                 },
                 {
                     "id": 202745,
@@ -21289,8 +21224,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 21,
-                    "avaliable": 72
+                    "sold": 23,
+                    "avaliable": 70
                 },
                 {
                     "id": 202836,
@@ -21676,8 +21611,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 76,
-                    "avaliable": 184
+                    "sold": 78,
+                    "avaliable": 182
                 },
                 {
                     "id": 196078,
@@ -21847,8 +21782,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 0,
-                    "avaliable": 58
+                    "sold": 2,
+                    "avaliable": 56
                 },
                 {
                     "id": 202625,
@@ -21931,8 +21866,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 28,
-                    "avaliable": 88
+                    "sold": 32,
+                    "avaliable": 84
                 },
                 {
                     "id": 199926,
@@ -22018,8 +21953,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 53,
-                    "avaliable": 64
+                    "sold": 56,
+                    "avaliable": 61
                 },
                 {
                     "id": 199491,
@@ -22060,8 +21995,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 58,
-                    "avaliable": 45
+                    "sold": 60,
+                    "avaliable": 43
                 },
                 {
                     "id": 202647,
@@ -22147,8 +22082,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 53,
-                    "avaliable": 41
+                    "sold": 57,
+                    "avaliable": 37
                 },
                 {
                     "id": 196174,
@@ -22364,8 +22299,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 62,
-                    "avaliable": 129
+                    "sold": 66,
+                    "avaliable": 125
                 },
                 {
                     "id": 199663,
@@ -22408,8 +22343,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 61,
-                    "avaliable": 68
+                    "sold": 62,
+                    "avaliable": 67
                 },
                 {
                     "id": 199827,
@@ -22625,8 +22560,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 86,
-                    "avaliable": 111
+                    "sold": 90,
+                    "avaliable": 107
                 },
                 {
                     "id": 202865,
@@ -22667,8 +22602,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 9,
-                    "avaliable": 107
+                    "sold": 11,
+                    "avaliable": 105
                 },
                 {
                     "id": 202852,
@@ -22751,8 +22686,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 39,
-                    "avaliable": 59
+                    "sold": 41,
+                    "avaliable": 57
                 },
                 {
                     "id": 195702,
@@ -22840,8 +22775,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 63,
-                    "avaliable": 152
+                    "sold": 65,
+                    "avaliable": 150
                 },
                 {
                     "id": 202752,
@@ -22884,8 +22819,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 4,
-                    "avaliable": 53
+                    "sold": 6,
+                    "avaliable": 51
                 },
                 {
                     "id": 195318,
@@ -22929,8 +22864,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 107,
-                    "avaliable": 166
+                    "sold": 108,
+                    "avaliable": 165
                 },
                 {
                     "id": 195708,
@@ -22971,8 +22906,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 64,
-                    "avaliable": 82
+                    "sold": 66,
+                    "avaliable": 80
                 },
                 {
                     "id": 195815,
@@ -23278,8 +23213,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 16,
-                    "avaliable": 86
+                    "sold": 20,
+                    "avaliable": 82
                 },
                 {
                     "id": 202746,
@@ -23322,8 +23257,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 7,
-                    "avaliable": 86
+                    "sold": 9,
+                    "avaliable": 84
                 },
                 {
                     "id": 202711,
@@ -23408,8 +23343,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 14,
-                    "avaliable": 67
+                    "sold": 17,
+                    "avaliable": 64
                 },
                 {
                     "id": 202861,
@@ -23492,8 +23427,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 25,
-                    "avaliable": 115
+                    "sold": 27,
+                    "avaliable": 113
                 },
                 {
                     "id": 195704,
@@ -23666,8 +23601,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 11,
-                    "avaliable": 12
+                    "sold": 13,
+                    "avaliable": 10
                 },
                 {
                     "id": 202765,
@@ -23798,8 +23733,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 6,
-                    "avaliable": 165
+                    "sold": 8,
+                    "avaliable": 163
                 },
                 {
                     "id": 195701,
@@ -23840,8 +23775,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 24,
-                    "avaliable": 106
+                    "sold": 26,
+                    "avaliable": 104
                 },
                 {
                     "id": 195895,
@@ -23884,8 +23819,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 28,
-                    "avaliable": 223
+                    "sold": 30,
+                    "avaliable": 221
                 },
                 {
                     "id": 196079,
@@ -23970,8 +23905,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 0,
-                    "avaliable": 70
+                    "sold": 2,
+                    "avaliable": 68
                 },
                 {
                     "id": 199927,
@@ -24450,8 +24385,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 0,
-                    "avaliable": 94
+                    "sold": 2,
+                    "avaliable": 92
                 },
                 {
                     "id": 201442,
@@ -25477,8 +25412,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 25,
-                    "avaliable": 135
+                    "sold": 28,
+                    "avaliable": 132
                 },
                 {
                     "id": 195830,
@@ -26671,8 +26606,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 0,
-                    "avaliable": 94
+                    "sold": 3,
+                    "avaliable": 91
                 },
                 {
                     "id": 202675,
@@ -26859,8 +26794,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 5,
-                    "avaliable": 98
+                    "sold": 6,
+                    "avaliable": 97
                 },
                 {
                     "id": 202693,
@@ -28930,8 +28865,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 18,
-                    "avaliable": 76
+                    "sold": 20,
+                    "avaliable": 74
                 },
                 {
                     "id": 202676,
@@ -29278,8 +29213,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 9,
-                    "avaliable": 120
+                    "sold": 11,
+                    "avaliable": 118
                 },
                 {
                     "id": 199942,
@@ -29492,8 +29427,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 8,
-                    "avaliable": 90
+                    "sold": 10,
+                    "avaliable": 88
                 },
                 {
                     "id": 202718,
@@ -29578,8 +29513,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 4,
-                    "avaliable": 54
+                    "sold": 6,
+                    "avaliable": 52
                 },
                 {
                     "id": 196348,
@@ -30183,8 +30118,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 4,
-                    "avaliable": 109
+                    "sold": 6,
+                    "avaliable": 107
                 },
                 {
                     "id": 199628,
@@ -30920,8 +30855,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 24,
-                    "avaliable": 91
+                    "sold": 29,
+                    "avaliable": 86
                 },
                 {
                     "id": 202379,
@@ -31052,8 +30987,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 5,
-                    "avaliable": 89
+                    "sold": 7,
+                    "avaliable": 87
                 },
                 {
                     "id": 202790,
@@ -31272,8 +31207,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 27,
-                    "avaliable": 90
+                    "sold": 29,
+                    "avaliable": 88
                 },
                 {
                     "id": 199798,
@@ -31575,8 +31510,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 18,
-                    "avaliable": 184
+                    "sold": 20,
+                    "avaliable": 182
                 },
                 {
                     "id": 202885,
@@ -32610,8 +32545,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 49,
-                    "avaliable": 69
+                    "sold": 53,
+                    "avaliable": 65
                 },
                 {
                     "id": 202688,
@@ -32699,8 +32634,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 28,
-                    "avaliable": 65
+                    "sold": 31,
+                    "avaliable": 62
                 },
                 {
                     "id": 199807,
@@ -32872,8 +32807,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 65,
-                    "avaliable": 115
+                    "sold": 67,
+                    "avaliable": 113
                 },
                 {
                     "id": 201452,
@@ -32958,8 +32893,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 19,
-                    "avaliable": 68
+                    "sold": 21,
+                    "avaliable": 66
                 },
                 {
                     "id": 202875,
@@ -33176,8 +33111,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 35,
-                    "avaliable": 109
+                    "sold": 37,
+                    "avaliable": 107
                 },
                 {
                     "id": 202307,
@@ -34607,8 +34542,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 55,
-                    "avaliable": 196
+                    "sold": 57,
+                    "avaliable": 194
                 },
                 {
                     "id": 196088,
@@ -35605,8 +35540,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 48,
-                    "avaliable": 55
+                    "sold": 50,
+                    "avaliable": 53
                 },
                 {
                     "id": 202738,
@@ -37016,6 +36951,52 @@
                     "avaliable": 116
                 },
                 {
+                    "id": 203218,
+                    "freeSeating": false,
+                    "published": true,
+                    "hold": false,
+                    "publishTime": null,
+                    "date": "2026-12-19T00:00:00.000Z",
+                    "time": "2026-12-19T02:15:00.000Z",
+                    "price": 115,
+                    "fbPrice": 0,
+                    "tags": [
+                        "ç¡è´å¸",
+                        "ç¡ææ£",
+                        "æ©å ´"
+                    ],
+                    "useManualTags": false,
+                    "manualTags": [],
+                    "seats": 116,
+                    "seatsHold": 8,
+                    "house": {
+                        "id": 75
+                    },
+                    "site": {
+                        "id": 6
+                    },
+                    "movie": {
+                        "id": 1659,
+                        "extId": "",
+                        "seq": -80,
+                        "subseq": 0,
+                        "category": "IIA",
+                        "category2": null,
+                        "dialect": "English",
+                        "dialect_lang": "{\"en\":\"English\",\"zh_hk\":\"è±æ\"}",
+                        "attr1": null,
+                        "attr2": null,
+                        "attr3": null,
+                        "attr4": null,
+                        "attr5": null,
+                        "note": null,
+                        "parent": null
+                    },
+                    "note": null,
+                    "sold": 0,
+                    "avaliable": 116
+                },
+                {
                     "id": 202389,
                     "freeSeating": false,
                     "published": true,
@@ -37058,8 +37039,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 7,
-                    "avaliable": 253
+                    "sold": 8,
+                    "avaliable": 252
                 },
                 {
                     "id": 199971,
@@ -37426,6 +37407,52 @@
                     "avaliable": 88
                 },
                 {
+                    "id": 203228,
+                    "freeSeating": false,
+                    "published": true,
+                    "hold": false,
+                    "publishTime": null,
+                    "date": "2026-12-19T00:00:00.000Z",
+                    "time": "2026-12-19T02:55:00.000Z",
+                    "price": 115,
+                    "fbPrice": 0,
+                    "tags": [
+                        "ç¡è´å¸",
+                        "ç¡ææ£",
+                        "æ©å ´"
+                    ],
+                    "useManualTags": false,
+                    "manualTags": [],
+                    "seats": 118,
+                    "seatsHold": 8,
+                    "house": {
+                        "id": 79
+                    },
+                    "site": {
+                        "id": 6
+                    },
+                    "movie": {
+                        "id": 1659,
+                        "extId": "",
+                        "seq": -80,
+                        "subseq": 0,
+                        "category": "IIA",
+                        "category2": null,
+                        "dialect": "English",
+                        "dialect_lang": "{\"en\":\"English\",\"zh_hk\":\"è±æ\"}",
+                        "attr1": null,
+                        "attr2": null,
+                        "attr3": null,
+                        "attr4": null,
+                        "attr5": null,
+                        "note": null,
+                        "parent": null
+                    },
+                    "note": null,
+                    "sold": 0,
+                    "avaliable": 118
+                },
+                {
                     "id": 199569,
                     "freeSeating": false,
                     "published": true,
@@ -37558,8 +37585,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 15,
-                    "avaliable": 93
+                    "sold": 16,
+                    "avaliable": 92
                 },
                 {
                     "id": 195881,
@@ -38100,8 +38127,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 3,
-                    "avaliable": 194
+                    "sold": 5,
+                    "avaliable": 192
                 },
                 {
                     "id": 203080,
@@ -38188,8 +38215,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 7,
-                    "avaliable": 86
+                    "sold": 9,
+                    "avaliable": 84
                 },
                 {
                     "id": 203116,
@@ -38760,6 +38787,51 @@
                     "note": null,
                     "sold": 0,
                     "avaliable": 70
+                },
+                {
+                    "id": 203219,
+                    "freeSeating": false,
+                    "published": true,
+                    "hold": false,
+                    "publishTime": null,
+                    "date": "2026-12-19T00:00:00.000Z",
+                    "time": "2026-12-19T05:05:00.000Z",
+                    "price": 145,
+                    "fbPrice": 0,
+                    "tags": [
+                        "ç¡è´å¸",
+                        "ç¡ææ£"
+                    ],
+                    "useManualTags": false,
+                    "manualTags": [],
+                    "seats": 116,
+                    "seatsHold": 8,
+                    "house": {
+                        "id": 75
+                    },
+                    "site": {
+                        "id": 6
+                    },
+                    "movie": {
+                        "id": 1659,
+                        "extId": "",
+                        "seq": -80,
+                        "subseq": 0,
+                        "category": "IIA",
+                        "category2": null,
+                        "dialect": "English",
+                        "dialect_lang": "{\"en\":\"English\",\"zh_hk\":\"è±æ\"}",
+                        "attr1": null,
+                        "attr2": null,
+                        "attr3": null,
+                        "attr4": null,
+                        "attr5": null,
+                        "note": null,
+                        "parent": null
+                    },
+                    "note": null,
+                    "sold": 0,
+                    "avaliable": 116
                 },
                 {
                     "id": 195368,
@@ -39369,6 +39441,51 @@
                     "note": null,
                     "sold": 11,
                     "avaliable": 102
+                },
+                {
+                    "id": 203229,
+                    "freeSeating": false,
+                    "published": true,
+                    "hold": false,
+                    "publishTime": null,
+                    "date": "2026-12-19T00:00:00.000Z",
+                    "time": "2026-12-19T05:45:00.000Z",
+                    "price": 145,
+                    "fbPrice": 0,
+                    "tags": [
+                        "ç¡è´å¸",
+                        "ç¡ææ£"
+                    ],
+                    "useManualTags": false,
+                    "manualTags": [],
+                    "seats": 118,
+                    "seatsHold": 8,
+                    "house": {
+                        "id": 79
+                    },
+                    "site": {
+                        "id": 6
+                    },
+                    "movie": {
+                        "id": 1659,
+                        "extId": "",
+                        "seq": -80,
+                        "subseq": 0,
+                        "category": "IIA",
+                        "category2": null,
+                        "dialect": "English",
+                        "dialect_lang": "{\"en\":\"English\",\"zh_hk\":\"è±æ\"}",
+                        "attr1": null,
+                        "attr2": null,
+                        "attr3": null,
+                        "attr4": null,
+                        "attr5": null,
+                        "note": null,
+                        "parent": null
+                    },
+                    "note": null,
+                    "sold": 0,
+                    "avaliable": 118
                 },
                 {
                     "id": 199570,
@@ -40062,8 +40179,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 0,
-                    "avaliable": 87
+                    "sold": 2,
+                    "avaliable": 85
                 },
                 {
                     "id": 203117,
@@ -40360,8 +40477,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 17,
-                    "avaliable": 102
+                    "sold": 20,
+                    "avaliable": 99
                 },
                 {
                     "id": 199576,
@@ -40705,8 +40822,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 16,
-                    "avaliable": 65
+                    "sold": 17,
+                    "avaliable": 64
                 },
                 {
                     "id": 199648,
@@ -40752,6 +40869,51 @@
                     "note": null,
                     "sold": 14,
                     "avaliable": 4
+                },
+                {
+                    "id": 203220,
+                    "freeSeating": false,
+                    "published": true,
+                    "hold": false,
+                    "publishTime": null,
+                    "date": "2026-12-19T00:00:00.000Z",
+                    "time": "2026-12-19T07:55:00.000Z",
+                    "price": 145,
+                    "fbPrice": 0,
+                    "tags": [
+                        "ç¡è´å¸",
+                        "ç¡ææ£"
+                    ],
+                    "useManualTags": false,
+                    "manualTags": [],
+                    "seats": 116,
+                    "seatsHold": 8,
+                    "house": {
+                        "id": 75
+                    },
+                    "site": {
+                        "id": 6
+                    },
+                    "movie": {
+                        "id": 1659,
+                        "extId": "",
+                        "seq": -80,
+                        "subseq": 0,
+                        "category": "IIA",
+                        "category2": null,
+                        "dialect": "English",
+                        "dialect_lang": "{\"en\":\"English\",\"zh_hk\":\"è±æ\"}",
+                        "attr1": null,
+                        "attr2": null,
+                        "attr3": null,
+                        "attr4": null,
+                        "attr5": null,
+                        "note": null,
+                        "parent": null
+                    },
+                    "note": null,
+                    "sold": 0,
+                    "avaliable": 116
                 },
                 {
                     "id": 202979,
@@ -41052,8 +41214,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 28,
-                    "avaliable": 223
+                    "sold": 30,
+                    "avaliable": 221
                 },
                 {
                     "id": 202288,
@@ -41269,8 +41431,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 8,
-                    "avaliable": 80
+                    "sold": 10,
+                    "avaliable": 78
                 },
                 {
                     "id": 202958,
@@ -41355,6 +41517,51 @@
                     "note": null,
                     "sold": 25,
                     "avaliable": 91
+                },
+                {
+                    "id": 203230,
+                    "freeSeating": false,
+                    "published": true,
+                    "hold": false,
+                    "publishTime": null,
+                    "date": "2026-12-19T00:00:00.000Z",
+                    "time": "2026-12-19T08:35:00.000Z",
+                    "price": 145,
+                    "fbPrice": 0,
+                    "tags": [
+                        "ç¡è´å¸",
+                        "ç¡ææ£"
+                    ],
+                    "useManualTags": false,
+                    "manualTags": [],
+                    "seats": 118,
+                    "seatsHold": 8,
+                    "house": {
+                        "id": 79
+                    },
+                    "site": {
+                        "id": 6
+                    },
+                    "movie": {
+                        "id": 1659,
+                        "extId": "",
+                        "seq": -80,
+                        "subseq": 0,
+                        "category": "IIA",
+                        "category2": null,
+                        "dialect": "English",
+                        "dialect_lang": "{\"en\":\"English\",\"zh_hk\":\"è±æ\"}",
+                        "attr1": null,
+                        "attr2": null,
+                        "attr3": null,
+                        "attr4": null,
+                        "attr5": null,
+                        "note": null,
+                        "parent": null
+                    },
+                    "note": null,
+                    "sold": 0,
+                    "avaliable": 118
                 },
                 {
                     "id": 195883,
@@ -42610,8 +42817,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 0,
-                    "avaliable": 81
+                    "sold": 2,
+                    "avaliable": 79
                 },
                 {
                     "id": 202980,
@@ -42654,6 +42861,51 @@
                     "note": null,
                     "sold": 0,
                     "avaliable": 74
+                },
+                {
+                    "id": 203221,
+                    "freeSeating": false,
+                    "published": true,
+                    "hold": false,
+                    "publishTime": null,
+                    "date": "2026-12-19T00:00:00.000Z",
+                    "time": "2026-12-19T10:45:00.000Z",
+                    "price": 145,
+                    "fbPrice": 0,
+                    "tags": [
+                        "ç¡è´å¸",
+                        "ç¡ææ£"
+                    ],
+                    "useManualTags": false,
+                    "manualTags": [],
+                    "seats": 116,
+                    "seatsHold": 8,
+                    "house": {
+                        "id": 75
+                    },
+                    "site": {
+                        "id": 6
+                    },
+                    "movie": {
+                        "id": 1659,
+                        "extId": "",
+                        "seq": -80,
+                        "subseq": 0,
+                        "category": "IIA",
+                        "category2": null,
+                        "dialect": "English",
+                        "dialect_lang": "{\"en\":\"English\",\"zh_hk\":\"è±æ\"}",
+                        "attr1": null,
+                        "attr2": null,
+                        "attr3": null,
+                        "attr4": null,
+                        "attr5": null,
+                        "note": null,
+                        "parent": null
+                    },
+                    "note": null,
+                    "sold": 0,
+                    "avaliable": 116
                 },
                 {
                     "id": 199649,
@@ -43259,8 +43511,53 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 16,
-                    "avaliable": 97
+                    "sold": 20,
+                    "avaliable": 93
+                },
+                {
+                    "id": 203231,
+                    "freeSeating": false,
+                    "published": true,
+                    "hold": false,
+                    "publishTime": null,
+                    "date": "2026-12-19T00:00:00.000Z",
+                    "time": "2026-12-19T11:25:00.000Z",
+                    "price": 145,
+                    "fbPrice": 0,
+                    "tags": [
+                        "ç¡è´å¸",
+                        "ç¡ææ£"
+                    ],
+                    "useManualTags": false,
+                    "manualTags": [],
+                    "seats": 118,
+                    "seatsHold": 8,
+                    "house": {
+                        "id": 79
+                    },
+                    "site": {
+                        "id": 6
+                    },
+                    "movie": {
+                        "id": 1659,
+                        "extId": "",
+                        "seq": -80,
+                        "subseq": 0,
+                        "category": "IIA",
+                        "category2": null,
+                        "dialect": "English",
+                        "dialect_lang": "{\"en\":\"English\",\"zh_hk\":\"è±æ\"}",
+                        "attr1": null,
+                        "attr2": null,
+                        "attr3": null,
+                        "attr4": null,
+                        "attr5": null,
+                        "note": null,
+                        "parent": null
+                    },
+                    "note": null,
+                    "sold": 0,
+                    "avaliable": 118
                 },
                 {
                     "id": 195884,
@@ -43871,8 +44168,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 11,
-                    "avaliable": 181
+                    "sold": 13,
+                    "avaliable": 179
                 },
                 {
                     "id": 203119,
@@ -43959,8 +44256,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 22,
-                    "avaliable": 175
+                    "sold": 24,
+                    "avaliable": 173
                 },
                 {
                     "id": 203083,
@@ -44258,8 +44555,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 20,
-                    "avaliable": 120
+                    "sold": 24,
+                    "avaliable": 116
                 },
                 {
                     "id": 199970,
@@ -44435,6 +44732,51 @@
                     "note": null,
                     "sold": 2,
                     "avaliable": 68
+                },
+                {
+                    "id": 203226,
+                    "freeSeating": false,
+                    "published": true,
+                    "hold": false,
+                    "publishTime": null,
+                    "date": "2026-12-19T00:00:00.000Z",
+                    "time": "2026-12-19T13:25:00.000Z",
+                    "price": 145,
+                    "fbPrice": 0,
+                    "tags": [
+                        "ç¡è´å¸",
+                        "ç¡ææ£"
+                    ],
+                    "useManualTags": false,
+                    "manualTags": [],
+                    "seats": 102,
+                    "seatsHold": 8,
+                    "house": {
+                        "id": 78
+                    },
+                    "site": {
+                        "id": 6
+                    },
+                    "movie": {
+                        "id": 1659,
+                        "extId": "",
+                        "seq": -80,
+                        "subseq": 0,
+                        "category": "IIA",
+                        "category2": null,
+                        "dialect": "English",
+                        "dialect_lang": "{\"en\":\"English\",\"zh_hk\":\"è±æ\"}",
+                        "attr1": null,
+                        "attr2": null,
+                        "attr3": null,
+                        "attr4": null,
+                        "attr5": null,
+                        "note": null,
+                        "parent": null
+                    },
+                    "note": null,
+                    "sold": 0,
+                    "avaliable": 102
                 },
                 {
                     "id": 199510,
@@ -44695,6 +45037,51 @@
                     "avaliable": 57
                 },
                 {
+                    "id": 203222,
+                    "freeSeating": false,
+                    "published": true,
+                    "hold": false,
+                    "publishTime": null,
+                    "date": "2026-12-19T00:00:00.000Z",
+                    "time": "2026-12-19T13:35:00.000Z",
+                    "price": 145,
+                    "fbPrice": 0,
+                    "tags": [
+                        "ç¡è´å¸",
+                        "ç¡ææ£"
+                    ],
+                    "useManualTags": false,
+                    "manualTags": [],
+                    "seats": 116,
+                    "seatsHold": 8,
+                    "house": {
+                        "id": 75
+                    },
+                    "site": {
+                        "id": 6
+                    },
+                    "movie": {
+                        "id": 1659,
+                        "extId": "",
+                        "seq": -80,
+                        "subseq": 0,
+                        "category": "IIA",
+                        "category2": null,
+                        "dialect": "English",
+                        "dialect_lang": "{\"en\":\"English\",\"zh_hk\":\"è±æ\"}",
+                        "attr1": null,
+                        "attr2": null,
+                        "attr3": null,
+                        "attr4": null,
+                        "attr5": null,
+                        "note": null,
+                        "parent": null
+                    },
+                    "note": null,
+                    "sold": 0,
+                    "avaliable": 116
+                },
+                {
                     "id": 195780,
                     "freeSeating": false,
                     "published": true,
@@ -44824,8 +45211,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 26,
-                    "avaliable": 154
+                    "sold": 30,
+                    "avaliable": 150
                 },
                 {
                     "id": 195456,
@@ -44911,8 +45298,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 49,
-                    "avaliable": 97
+                    "sold": 51,
+                    "avaliable": 95
                 },
                 {
                     "id": 195970,
@@ -45125,8 +45512,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 16,
-                    "avaliable": 87
+                    "sold": 19,
+                    "avaliable": 84
                 },
                 {
                     "id": 199573,
@@ -45474,6 +45861,51 @@
                     "avaliable": 260
                 },
                 {
+                    "id": 203232,
+                    "freeSeating": false,
+                    "published": true,
+                    "hold": false,
+                    "publishTime": null,
+                    "date": "2026-12-19T00:00:00.000Z",
+                    "time": "2026-12-19T14:15:00.000Z",
+                    "price": 145,
+                    "fbPrice": 0,
+                    "tags": [
+                        "ç¡è´å¸",
+                        "ç¡ææ£"
+                    ],
+                    "useManualTags": false,
+                    "manualTags": [],
+                    "seats": 118,
+                    "seatsHold": 8,
+                    "house": {
+                        "id": 79
+                    },
+                    "site": {
+                        "id": 6
+                    },
+                    "movie": {
+                        "id": 1659,
+                        "extId": "",
+                        "seq": -80,
+                        "subseq": 0,
+                        "category": "IIA",
+                        "category2": null,
+                        "dialect": "English",
+                        "dialect_lang": "{\"en\":\"English\",\"zh_hk\":\"è±æ\"}",
+                        "attr1": null,
+                        "attr2": null,
+                        "attr3": null,
+                        "attr4": null,
+                        "attr5": null,
+                        "note": null,
+                        "parent": null
+                    },
+                    "note": null,
+                    "sold": 0,
+                    "avaliable": 118
+                },
+                {
                     "id": 201227,
                     "freeSeating": false,
                     "published": true,
@@ -45690,8 +46122,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 0,
-                    "avaliable": 191
+                    "sold": 2,
+                    "avaliable": 189
                 },
                 {
                     "id": 199867,
@@ -45865,8 +46297,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 4,
-                    "avaliable": 94
+                    "sold": 6,
+                    "avaliable": 92
                 },
                 {
                     "id": 202916,
@@ -46742,6 +47174,53 @@
                     "avaliable": 127
                 },
                 {
+                    "id": 203203,
+                    "freeSeating": false,
+                    "published": true,
+                    "hold": false,
+                    "publishTime": null,
+                    "date": "2026-12-20T00:00:00.000Z",
+                    "time": "2026-12-20T01:40:00.000Z",
+                    "price": 115,
+                    "fbPrice": 0,
+                    "tags": [
+                        "ç¡è´å¸",
+                        "ç¡ææ£",
+                        "é ­å ´",
+                        "æ©å ´"
+                    ],
+                    "useManualTags": false,
+                    "manualTags": [],
+                    "seats": 116,
+                    "seatsHold": 8,
+                    "house": {
+                        "id": 75
+                    },
+                    "site": {
+                        "id": 6
+                    },
+                    "movie": {
+                        "id": 1659,
+                        "extId": "",
+                        "seq": -80,
+                        "subseq": 0,
+                        "category": "IIA",
+                        "category2": null,
+                        "dialect": "English",
+                        "dialect_lang": "{\"en\":\"English\",\"zh_hk\":\"è±æ\"}",
+                        "attr1": null,
+                        "attr2": null,
+                        "attr3": null,
+                        "attr4": null,
+                        "attr5": null,
+                        "note": null,
+                        "parent": null
+                    },
+                    "note": null,
+                    "sold": 1,
+                    "avaliable": 115
+                },
+                {
                     "id": 199989,
                     "freeSeating": false,
                     "published": true,
@@ -46828,8 +47307,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 12,
-                    "avaliable": 6
+                    "sold": 13,
+                    "avaliable": 5
                 },
                 {
                     "id": 199535,
@@ -47781,8 +48260,54 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 25,
-                    "avaliable": 92
+                    "sold": 27,
+                    "avaliable": 90
+                },
+                {
+                    "id": 203213,
+                    "freeSeating": false,
+                    "published": true,
+                    "hold": false,
+                    "publishTime": null,
+                    "date": "2026-12-20T00:00:00.000Z",
+                    "time": "2026-12-20T02:55:00.000Z",
+                    "price": 115,
+                    "fbPrice": 0,
+                    "tags": [
+                        "ç¡è´å¸",
+                        "ç¡ææ£",
+                        "æ©å ´"
+                    ],
+                    "useManualTags": false,
+                    "manualTags": [],
+                    "seats": 118,
+                    "seatsHold": 8,
+                    "house": {
+                        "id": 79
+                    },
+                    "site": {
+                        "id": 6
+                    },
+                    "movie": {
+                        "id": 1659,
+                        "extId": "",
+                        "seq": -80,
+                        "subseq": 0,
+                        "category": "IIA",
+                        "category2": null,
+                        "dialect": "English",
+                        "dialect_lang": "{\"en\":\"English\",\"zh_hk\":\"è±æ\"}",
+                        "attr1": null,
+                        "attr2": null,
+                        "attr3": null,
+                        "attr4": null,
+                        "attr5": null,
+                        "note": null,
+                        "parent": null
+                    },
+                    "note": null,
+                    "sold": 0,
+                    "avaliable": 118
                 },
                 {
                     "id": 199540,
@@ -48142,8 +48667,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 29,
-                    "avaliable": 142
+                    "sold": 31,
+                    "avaliable": 140
                 },
                 {
                     "id": 201281,
@@ -48681,6 +49206,52 @@
                     "avaliable": 129
                 },
                 {
+                    "id": 203204,
+                    "freeSeating": false,
+                    "published": true,
+                    "hold": false,
+                    "publishTime": null,
+                    "date": "2026-12-20T00:00:00.000Z",
+                    "time": "2026-12-20T04:30:00.000Z",
+                    "price": 115,
+                    "fbPrice": 0,
+                    "tags": [
+                        "ç¡è´å¸",
+                        "ç¡ææ£",
+                        "æ©å ´"
+                    ],
+                    "useManualTags": false,
+                    "manualTags": [],
+                    "seats": 116,
+                    "seatsHold": 8,
+                    "house": {
+                        "id": 75
+                    },
+                    "site": {
+                        "id": 6
+                    },
+                    "movie": {
+                        "id": 1659,
+                        "extId": "",
+                        "seq": -80,
+                        "subseq": 0,
+                        "category": "IIA",
+                        "category2": null,
+                        "dialect": "English",
+                        "dialect_lang": "{\"en\":\"English\",\"zh_hk\":\"è±æ\"}",
+                        "attr1": null,
+                        "attr2": null,
+                        "attr3": null,
+                        "attr4": null,
+                        "attr5": null,
+                        "note": null,
+                        "parent": null
+                    },
+                    "note": null,
+                    "sold": 0,
+                    "avaliable": 116
+                },
+                {
                     "id": 199990,
                     "freeSeating": false,
                     "published": true,
@@ -49153,8 +49724,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 48,
-                    "avaliable": 145
+                    "sold": 50,
+                    "avaliable": 143
                 },
                 {
                     "id": 196050,
@@ -49589,6 +50160,51 @@
                     "avaliable": 74
                 },
                 {
+                    "id": 203214,
+                    "freeSeating": false,
+                    "published": true,
+                    "hold": false,
+                    "publishTime": null,
+                    "date": "2026-12-20T00:00:00.000Z",
+                    "time": "2026-12-20T05:45:00.000Z",
+                    "price": 145,
+                    "fbPrice": 0,
+                    "tags": [
+                        "ç¡è´å¸",
+                        "ç¡ææ£"
+                    ],
+                    "useManualTags": false,
+                    "manualTags": [],
+                    "seats": 118,
+                    "seatsHold": 8,
+                    "house": {
+                        "id": 79
+                    },
+                    "site": {
+                        "id": 6
+                    },
+                    "movie": {
+                        "id": 1659,
+                        "extId": "",
+                        "seq": -80,
+                        "subseq": 0,
+                        "category": "IIA",
+                        "category2": null,
+                        "dialect": "English",
+                        "dialect_lang": "{\"en\":\"English\",\"zh_hk\":\"è±æ\"}",
+                        "attr1": null,
+                        "attr2": null,
+                        "attr3": null,
+                        "attr4": null,
+                        "attr5": null,
+                        "note": null,
+                        "parent": null
+                    },
+                    "note": null,
+                    "sold": 0,
+                    "avaliable": 118
+                },
+                {
                     "id": 199541,
                     "freeSeating": false,
                     "published": true,
@@ -49671,8 +50287,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 51,
-                    "avaliable": 200
+                    "sold": 53,
+                    "avaliable": 198
                 },
                 {
                     "id": 196198,
@@ -50457,6 +51073,51 @@
                     "avaliable": 119
                 },
                 {
+                    "id": 203205,
+                    "freeSeating": false,
+                    "published": true,
+                    "hold": false,
+                    "publishTime": null,
+                    "date": "2026-12-20T00:00:00.000Z",
+                    "time": "2026-12-20T07:20:00.000Z",
+                    "price": 145,
+                    "fbPrice": 0,
+                    "tags": [
+                        "ç¡è´å¸",
+                        "ç¡ææ£"
+                    ],
+                    "useManualTags": false,
+                    "manualTags": [],
+                    "seats": 116,
+                    "seatsHold": 8,
+                    "house": {
+                        "id": 75
+                    },
+                    "site": {
+                        "id": 6
+                    },
+                    "movie": {
+                        "id": 1659,
+                        "extId": "",
+                        "seq": -80,
+                        "subseq": 0,
+                        "category": "IIA",
+                        "category2": null,
+                        "dialect": "English",
+                        "dialect_lang": "{\"en\":\"English\",\"zh_hk\":\"è±æ\"}",
+                        "attr1": null,
+                        "attr2": null,
+                        "attr3": null,
+                        "attr4": null,
+                        "attr5": null,
+                        "note": null,
+                        "parent": null
+                    },
+                    "note": null,
+                    "sold": 0,
+                    "avaliable": 116
+                },
+                {
                     "id": 199991,
                     "freeSeating": false,
                     "published": true,
@@ -50711,6 +51372,51 @@
                     },
                     "note": null,
                     "sold": 11,
+                    "avaliable": 102
+                },
+                {
+                    "id": 203209,
+                    "freeSeating": false,
+                    "published": true,
+                    "hold": false,
+                    "publishTime": null,
+                    "date": "2026-12-20T00:00:00.000Z",
+                    "time": "2026-12-20T07:50:00.000Z",
+                    "price": 145,
+                    "fbPrice": 0,
+                    "tags": [
+                        "ç¡è´å¸",
+                        "ç¡ææ£"
+                    ],
+                    "useManualTags": false,
+                    "manualTags": [],
+                    "seats": 102,
+                    "seatsHold": 8,
+                    "house": {
+                        "id": 78
+                    },
+                    "site": {
+                        "id": 6
+                    },
+                    "movie": {
+                        "id": 1659,
+                        "extId": "",
+                        "seq": -80,
+                        "subseq": 0,
+                        "category": "IIA",
+                        "category2": null,
+                        "dialect": "English",
+                        "dialect_lang": "{\"en\":\"English\",\"zh_hk\":\"è±æ\"}",
+                        "attr1": null,
+                        "attr2": null,
+                        "attr3": null,
+                        "attr4": null,
+                        "attr5": null,
+                        "note": null,
+                        "parent": null
+                    },
+                    "note": null,
+                    "sold": 0,
                     "avaliable": 102
                 },
                 {
@@ -50972,8 +51678,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 43,
-                    "avaliable": 150
+                    "sold": 45,
+                    "avaliable": 148
                 },
                 {
                     "id": 196051,
@@ -51016,8 +51722,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 20,
-                    "avaliable": 240
+                    "sold": 22,
+                    "avaliable": 238
                 },
                 {
                     "id": 202293,
@@ -51105,8 +51811,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 33,
-                    "avaliable": 218
+                    "sold": 37,
+                    "avaliable": 214
                 },
                 {
                     "id": 203064,
@@ -51191,8 +51897,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 4,
-                    "avaliable": 104
+                    "sold": 8,
+                    "avaliable": 100
                 },
                 {
                     "id": 199566,
@@ -51407,6 +52113,51 @@
                     "avaliable": 88
                 },
                 {
+                    "id": 203215,
+                    "freeSeating": false,
+                    "published": true,
+                    "hold": false,
+                    "publishTime": null,
+                    "date": "2026-12-20T00:00:00.000Z",
+                    "time": "2026-12-20T08:35:00.000Z",
+                    "price": 145,
+                    "fbPrice": 0,
+                    "tags": [
+                        "ç¡è´å¸",
+                        "ç¡ææ£"
+                    ],
+                    "useManualTags": false,
+                    "manualTags": [],
+                    "seats": 118,
+                    "seatsHold": 8,
+                    "house": {
+                        "id": 79
+                    },
+                    "site": {
+                        "id": 6
+                    },
+                    "movie": {
+                        "id": 1659,
+                        "extId": "",
+                        "seq": -80,
+                        "subseq": 0,
+                        "category": "IIA",
+                        "category2": null,
+                        "dialect": "English",
+                        "dialect_lang": "{\"en\":\"English\",\"zh_hk\":\"è±æ\"}",
+                        "attr1": null,
+                        "attr2": null,
+                        "attr3": null,
+                        "attr4": null,
+                        "attr5": null,
+                        "note": null,
+                        "parent": null
+                    },
+                    "note": null,
+                    "sold": 0,
+                    "avaliable": 118
+                },
+                {
                     "id": 199542,
                     "freeSeating": false,
                     "published": true,
@@ -51445,8 +52196,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 31,
-                    "avaliable": 72
+                    "sold": 33,
+                    "avaliable": 70
                 },
                 {
                     "id": 195867,
@@ -52278,6 +53029,51 @@
                     "avaliable": 127
                 },
                 {
+                    "id": 203206,
+                    "freeSeating": false,
+                    "published": true,
+                    "hold": false,
+                    "publishTime": null,
+                    "date": "2026-12-20T00:00:00.000Z",
+                    "time": "2026-12-20T10:10:00.000Z",
+                    "price": 145,
+                    "fbPrice": 0,
+                    "tags": [
+                        "ç¡è´å¸",
+                        "ç¡ææ£"
+                    ],
+                    "useManualTags": false,
+                    "manualTags": [],
+                    "seats": 116,
+                    "seatsHold": 8,
+                    "house": {
+                        "id": 75
+                    },
+                    "site": {
+                        "id": 6
+                    },
+                    "movie": {
+                        "id": 1659,
+                        "extId": "",
+                        "seq": -80,
+                        "subseq": 0,
+                        "category": "IIA",
+                        "category2": null,
+                        "dialect": "English",
+                        "dialect_lang": "{\"en\":\"English\",\"zh_hk\":\"è±æ\"}",
+                        "attr1": null,
+                        "attr2": null,
+                        "attr3": null,
+                        "attr4": null,
+                        "attr5": null,
+                        "note": null,
+                        "parent": null
+                    },
+                    "note": null,
+                    "sold": 0,
+                    "avaliable": 116
+                },
+                {
                     "id": 199992,
                     "freeSeating": false,
                     "published": true,
@@ -52968,8 +53764,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 4,
-                    "avaliable": 247
+                    "sold": 6,
+                    "avaliable": 245
                 },
                 {
                     "id": 203074,
@@ -53269,6 +54065,51 @@
                     "note": null,
                     "sold": 5,
                     "avaliable": 112
+                },
+                {
+                    "id": 203216,
+                    "freeSeating": false,
+                    "published": true,
+                    "hold": false,
+                    "publishTime": null,
+                    "date": "2026-12-20T00:00:00.000Z",
+                    "time": "2026-12-20T11:25:00.000Z",
+                    "price": 145,
+                    "fbPrice": 0,
+                    "tags": [
+                        "ç¡è´å¸",
+                        "ç¡ææ£"
+                    ],
+                    "useManualTags": false,
+                    "manualTags": [],
+                    "seats": 118,
+                    "seatsHold": 8,
+                    "house": {
+                        "id": 79
+                    },
+                    "site": {
+                        "id": 6
+                    },
+                    "movie": {
+                        "id": 1659,
+                        "extId": "",
+                        "seq": -80,
+                        "subseq": 0,
+                        "category": "IIA",
+                        "category2": null,
+                        "dialect": "English",
+                        "dialect_lang": "{\"en\":\"English\",\"zh_hk\":\"è±æ\"}",
+                        "attr1": null,
+                        "attr2": null,
+                        "attr3": null,
+                        "attr4": null,
+                        "attr5": null,
+                        "note": null,
+                        "parent": null
+                    },
+                    "note": null,
+                    "sold": 0,
+                    "avaliable": 118
                 },
                 {
                     "id": 195868,
@@ -53614,8 +54455,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 4,
-                    "avaliable": 89
+                    "sold": 6,
+                    "avaliable": 87
                 },
                 {
                     "id": 203134,
@@ -54182,6 +55023,51 @@
                     "note": null,
                     "sold": 8,
                     "avaliable": 121
+                },
+                {
+                    "id": 203207,
+                    "freeSeating": false,
+                    "published": true,
+                    "hold": false,
+                    "publishTime": null,
+                    "date": "2026-12-20T00:00:00.000Z",
+                    "time": "2026-12-20T13:00:00.000Z",
+                    "price": 145,
+                    "fbPrice": 0,
+                    "tags": [
+                        "ç¡è´å¸",
+                        "ç¡ææ£"
+                    ],
+                    "useManualTags": false,
+                    "manualTags": [],
+                    "seats": 116,
+                    "seatsHold": 8,
+                    "house": {
+                        "id": 75
+                    },
+                    "site": {
+                        "id": 6
+                    },
+                    "movie": {
+                        "id": 1659,
+                        "extId": "",
+                        "seq": -80,
+                        "subseq": 0,
+                        "category": "IIA",
+                        "category2": null,
+                        "dialect": "English",
+                        "dialect_lang": "{\"en\":\"English\",\"zh_hk\":\"è±æ\"}",
+                        "attr1": null,
+                        "attr2": null,
+                        "attr3": null,
+                        "attr4": null,
+                        "attr5": null,
+                        "note": null,
+                        "parent": null
+                    },
+                    "note": null,
+                    "sold": 0,
+                    "avaliable": 116
                 },
                 {
                     "id": 199583,
@@ -55352,6 +56238,51 @@
                     "note": null,
                     "sold": 0,
                     "avaliable": 260
+                },
+                {
+                    "id": 203217,
+                    "freeSeating": false,
+                    "published": true,
+                    "hold": false,
+                    "publishTime": null,
+                    "date": "2026-12-20T00:00:00.000Z",
+                    "time": "2026-12-20T14:15:00.000Z",
+                    "price": 145,
+                    "fbPrice": 0,
+                    "tags": [
+                        "ç¡è´å¸",
+                        "ç¡ææ£"
+                    ],
+                    "useManualTags": false,
+                    "manualTags": [],
+                    "seats": 118,
+                    "seatsHold": 8,
+                    "house": {
+                        "id": 79
+                    },
+                    "site": {
+                        "id": 6
+                    },
+                    "movie": {
+                        "id": 1659,
+                        "extId": "",
+                        "seq": -80,
+                        "subseq": 0,
+                        "category": "IIA",
+                        "category2": null,
+                        "dialect": "English",
+                        "dialect_lang": "{\"en\":\"English\",\"zh_hk\":\"è±æ\"}",
+                        "attr1": null,
+                        "attr2": null,
+                        "attr3": null,
+                        "attr4": null,
+                        "attr5": null,
+                        "note": null,
+                        "parent": null
+                    },
+                    "note": null,
+                    "sold": 0,
+                    "avaliable": 118
                 },
                 {
                     "id": 199544,
@@ -57051,8 +57982,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 15,
-                    "avaliable": 115
+                    "sold": 20,
+                    "avaliable": 110
                 },
                 {
                     "id": 201298,
@@ -57271,8 +58202,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 25,
-                    "avaliable": 121
+                    "sold": 27,
+                    "avaliable": 119
                 },
                 {
                     "id": 195992,
@@ -59526,8 +60457,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 8,
-                    "avaliable": 12
+                    "sold": 10,
+                    "avaliable": 10
                 },
                 {
                     "id": 200059,
@@ -60314,8 +61245,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 20,
-                    "avaliable": 165
+                    "sold": 22,
+                    "avaliable": 163
                 },
                 {
                     "id": 196292,
@@ -62296,8 +63227,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 0,
-                    "avaliable": 146
+                    "sold": 4,
+                    "avaliable": 142
                 },
                 {
                     "id": 200575,
@@ -62766,8 +63697,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 0,
-                    "avaliable": 193
+                    "sold": 3,
+                    "avaliable": 190
                 },
                 {
                     "id": 200188,
@@ -63280,8 +64211,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 3,
-                    "avaliable": 190
+                    "sold": 5,
+                    "avaliable": 188
                 },
                 {
                     "id": 200190,
@@ -63366,8 +64297,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 8,
-                    "avaliable": 152
+                    "sold": 10,
+                    "avaliable": 150
                 },
                 {
                     "id": 200273,
@@ -64896,8 +65827,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 7,
-                    "avaliable": 186
+                    "sold": 9,
+                    "avaliable": 184
                 },
                 {
                     "id": 200251,
@@ -65956,8 +66887,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 26,
-                    "avaliable": 247
+                    "sold": 28,
+                    "avaliable": 245
                 },
                 {
                     "id": 200213,
@@ -66259,8 +67190,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 38,
-                    "avaliable": 235
+                    "sold": 40,
+                    "avaliable": 233
                 },
                 {
                     "id": 200178,
@@ -66389,8 +67320,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 2,
-                    "avaliable": 249
+                    "sold": 4,
+                    "avaliable": 247
                 },
                 {
                     "id": 200532,
@@ -67581,8 +68512,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 14,
-                    "avaliable": 259
+                    "sold": 16,
+                    "avaliable": 257
                 },
                 {
                     "id": 200182,
@@ -72835,10 +73766,10 @@
             "performance_stats": {
                 "total_shows": 74,
                 "total_seats": 14948,
-                "tickets_sold": 1653,
-                "unsold_seats": 13295,
-                "occupancy_rate": "11.1%",
-                "total_revenue_hkd": 256035
+                "tickets_sold": 1670,
+                "unsold_seats": 13278,
+                "occupancy_rate": "11.2%",
+                "total_revenue_hkd": 258655
             },
             "shows": [
                 {
@@ -72973,8 +73904,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 56,
-                    "avaliable": 146
+                    "sold": 61,
+                    "avaliable": 141
                 },
                 {
                     "id": 195724,
@@ -73065,8 +73996,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 17,
-                    "avaliable": 185
+                    "sold": 19,
+                    "avaliable": 183
                 },
                 {
                     "id": 195911,
@@ -73652,8 +74583,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 77,
-                    "avaliable": 125
+                    "sold": 79,
+                    "avaliable": 123
                 },
                 {
                     "id": 196020,
@@ -74104,8 +75035,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 8,
-                    "avaliable": 194
+                    "sold": 10,
+                    "avaliable": 192
                 },
                 {
                     "id": 195955,
@@ -74418,8 +75349,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 14,
-                    "avaliable": 188
+                    "sold": 16,
+                    "avaliable": 186
                 },
                 {
                     "id": 200295,
@@ -74868,8 +75799,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 0,
-                    "avaliable": 202
+                    "sold": 2,
+                    "avaliable": 200
                 },
                 {
                     "id": 200341,
@@ -74958,8 +75889,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 15,
-                    "avaliable": 187
+                    "sold": 17,
+                    "avaliable": 185
                 },
                 {
                     "id": 200343,
@@ -76273,10 +77204,10 @@
             "performance_stats": {
                 "total_shows": 74,
                 "total_seats": 22559,
-                "tickets_sold": 5790,
-                "unsold_seats": 16769,
-                "occupancy_rate": "25.7%",
-                "total_revenue_hkd": 992290
+                "tickets_sold": 5864,
+                "unsold_seats": 16695,
+                "occupancy_rate": "26.0%",
+                "total_revenue_hkd": 1004830
             },
             "shows": [
                 {
@@ -76321,8 +77252,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 81,
-                    "avaliable": 180
+                    "sold": 85,
+                    "avaliable": 176
                 },
                 {
                     "id": 195716,
@@ -76366,8 +77297,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 97,
-                    "avaliable": 223
+                    "sold": 98,
+                    "avaliable": 222
                 },
                 {
                     "id": 199916,
@@ -76408,8 +77339,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 71,
-                    "avaliable": 190
+                    "sold": 73,
+                    "avaliable": 188
                 },
                 {
                     "id": 195717,
@@ -76576,8 +77507,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 179,
-                    "avaliable": 82
+                    "sold": 180,
+                    "avaliable": 81
                 },
                 {
                     "id": 198513,
@@ -76705,8 +77636,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 53,
-                    "avaliable": 208
+                    "sold": 55,
+                    "avaliable": 206
                 },
                 {
                     "id": 195747,
@@ -76750,8 +77681,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 63,
-                    "avaliable": 257
+                    "sold": 66,
+                    "avaliable": 254
                 },
                 {
                     "id": 199939,
@@ -76792,8 +77723,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 53,
-                    "avaliable": 208
+                    "sold": 56,
+                    "avaliable": 205
                 },
                 {
                     "id": 195748,
@@ -76834,8 +77765,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 89,
-                    "avaliable": 231
+                    "sold": 90,
+                    "avaliable": 230
                 },
                 {
                     "id": 199940,
@@ -76876,8 +77807,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 79,
-                    "avaliable": 182
+                    "sold": 81,
+                    "avaliable": 180
                 },
                 {
                     "id": 195749,
@@ -77002,8 +77933,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 162,
-                    "avaliable": 99
+                    "sold": 164,
+                    "avaliable": 97
                 },
                 {
                     "id": 195750,
@@ -77173,8 +78104,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 173,
-                    "avaliable": 147
+                    "sold": 175,
+                    "avaliable": 145
                 },
                 {
                     "id": 195818,
@@ -77257,8 +78188,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 123,
-                    "avaliable": 138
+                    "sold": 125,
+                    "avaliable": 136
                 },
                 {
                     "id": 195819,
@@ -77299,8 +78230,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 163,
-                    "avaliable": 157
+                    "sold": 167,
+                    "avaliable": 153
                 },
                 {
                     "id": 199390,
@@ -77341,8 +78272,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 105,
-                    "avaliable": 156
+                    "sold": 108,
+                    "avaliable": 153
                 },
                 {
                     "id": 195820,
@@ -77383,8 +78314,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 133,
-                    "avaliable": 187
+                    "sold": 135,
+                    "avaliable": 185
                 },
                 {
                     "id": 199979,
@@ -77515,8 +78446,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 104,
-                    "avaliable": 157
+                    "sold": 110,
+                    "avaliable": 151
                 },
                 {
                     "id": 195823,
@@ -77599,8 +78530,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 116,
-                    "avaliable": 145
+                    "sold": 120,
+                    "avaliable": 141
                 },
                 {
                     "id": 195824,
@@ -77683,8 +78614,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 103,
-                    "avaliable": 158
+                    "sold": 107,
+                    "avaliable": 154
                 },
                 {
                     "id": 199983,
@@ -77767,8 +78698,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 75,
-                    "avaliable": 245
+                    "sold": 79,
+                    "avaliable": 241
                 },
                 {
                     "id": 195834,
@@ -77812,8 +78743,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 49,
-                    "avaliable": 271
+                    "sold": 51,
+                    "avaliable": 269
                 },
                 {
                     "id": 195835,
@@ -77854,8 +78785,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 55,
-                    "avaliable": 265
+                    "sold": 57,
+                    "avaliable": 263
                 },
                 {
                     "id": 195836,
@@ -77980,8 +78911,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 65,
-                    "avaliable": 255
+                    "sold": 67,
+                    "avaliable": 253
                 },
                 {
                     "id": 195839,
@@ -78193,8 +79124,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 34,
-                    "avaliable": 286
+                    "sold": 38,
+                    "avaliable": 282
                 },
                 {
                     "id": 200330,
@@ -78493,8 +79424,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 27,
-                    "avaliable": 293
+                    "sold": 28,
+                    "avaliable": 292
                 },
                 {
                     "id": 200349,
@@ -78535,8 +79466,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 50,
-                    "avaliable": 270
+                    "sold": 52,
+                    "avaliable": 268
                 },
                 {
                     "id": 200350,
@@ -78619,8 +79550,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 41,
-                    "avaliable": 279
+                    "sold": 43,
+                    "avaliable": 277
                 },
                 {
                     "id": 200352,
@@ -78706,8 +79637,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 90,
-                    "avaliable": 230
+                    "sold": 92,
+                    "avaliable": 228
                 },
                 {
                     "id": 200354,
@@ -78790,8 +79721,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 41,
-                    "avaliable": 279
+                    "sold": 44,
+                    "avaliable": 276
                 },
                 {
                     "id": 200356,
@@ -78877,8 +79808,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 30,
-                    "avaliable": 290
+                    "sold": 32,
+                    "avaliable": 288
                 },
                 {
                     "id": 200358,
@@ -79526,10 +80457,10 @@
             "performance_stats": {
                 "total_shows": 102,
                 "total_seats": 9651,
-                "tickets_sold": 4435,
-                "unsold_seats": 5216,
-                "occupancy_rate": "46.0%",
-                "total_revenue_hkd": 994430
+                "tickets_sold": 4474,
+                "unsold_seats": 5177,
+                "occupancy_rate": "46.4%",
+                "total_revenue_hkd": 1003160
             },
             "shows": [
                 {
@@ -79797,8 +80728,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 95,
-                    "avaliable": 26
+                    "sold": 97,
+                    "avaliable": 24
                 },
                 {
                     "id": 195631,
@@ -80064,8 +80995,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 33,
-                    "avaliable": 19
+                    "sold": 35,
+                    "avaliable": 17
                 },
                 {
                     "id": 195902,
@@ -81524,8 +82455,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 31,
-                    "avaliable": 90
+                    "sold": 33,
+                    "avaliable": 88
                 },
                 {
                     "id": 195804,
@@ -81788,8 +82719,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 62,
-                    "avaliable": 59
+                    "sold": 67,
+                    "avaliable": 54
                 },
                 {
                     "id": 195953,
@@ -82054,8 +82985,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 56,
-                    "avaliable": 65
+                    "sold": 58,
+                    "avaliable": 63
                 },
                 {
                     "id": 200443,
@@ -82452,8 +83383,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 44,
-                    "avaliable": 77
+                    "sold": 50,
+                    "avaliable": 71
                 },
                 {
                     "id": 200452,
@@ -82584,8 +83515,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 26,
-                    "avaliable": 26
+                    "sold": 30,
+                    "avaliable": 22
                 },
                 {
                     "id": 200329,
@@ -82628,8 +83559,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 16,
-                    "avaliable": 105
+                    "sold": 18,
+                    "avaliable": 103
                 },
                 {
                     "id": 200362,
@@ -82805,8 +83736,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 26,
-                    "avaliable": 26
+                    "sold": 28,
+                    "avaliable": 24
                 },
                 {
                     "id": 200364,
@@ -82849,8 +83780,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 57,
-                    "avaliable": 64
+                    "sold": 59,
+                    "avaliable": 62
                 },
                 {
                     "id": 200461,
@@ -83467,8 +84398,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 20,
-                    "avaliable": 32
+                    "sold": 22,
+                    "avaliable": 30
                 },
                 {
                     "id": 200384,
@@ -83555,8 +84486,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 12,
-                    "avaliable": 40
+                    "sold": 17,
+                    "avaliable": 35
                 },
                 {
                     "id": 200385,
@@ -83997,8 +84928,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 13,
-                    "avaliable": 108
+                    "sold": 15,
+                    "avaliable": 106
                 },
                 {
                     "id": 200432,
@@ -84041,8 +84972,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 2,
-                    "avaliable": 119
+                    "sold": 3,
+                    "avaliable": 118
                 }
             ]
         },
@@ -85896,10 +86827,10 @@
             "performance_stats": {
                 "total_shows": 3,
                 "total_seats": 626,
-                "tickets_sold": 303,
-                "unsold_seats": 323,
-                "occupancy_rate": "48.4%",
-                "total_revenue_hkd": 46105
+                "tickets_sold": 304,
+                "unsold_seats": 322,
+                "occupancy_rate": "48.6%",
+                "total_revenue_hkd": 46265
             },
             "shows": [
                 {
@@ -85983,8 +86914,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 88,
-                    "avaliable": 72
+                    "sold": 89,
+                    "avaliable": 71
                 },
                 {
                     "id": 195811,
@@ -86126,10 +87057,10 @@
             "performance_stats": {
                 "total_shows": 1,
                 "total_seats": 261,
-                "tickets_sold": 118,
-                "unsold_seats": 143,
-                "occupancy_rate": "45.2%",
-                "total_revenue_hkd": 21240
+                "tickets_sold": 119,
+                "unsold_seats": 142,
+                "occupancy_rate": "45.6%",
+                "total_revenue_hkd": 21420
             },
             "shows": [
                 {
@@ -86171,8 +87102,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 118,
-                    "avaliable": 143
+                    "sold": 119,
+                    "avaliable": 142
                 }
             ]
         },
@@ -87054,10 +87985,10 @@
             "performance_stats": {
                 "total_shows": 4,
                 "total_seats": 277,
-                "tickets_sold": 247,
-                "unsold_seats": 30,
-                "occupancy_rate": "89.2%",
-                "total_revenue_hkd": 56810
+                "tickets_sold": 248,
+                "unsold_seats": 29,
+                "occupancy_rate": "89.5%",
+                "total_revenue_hkd": 57040
             },
             "shows": [
                 {
@@ -87143,8 +88074,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 107,
-                    "avaliable": 14
+                    "sold": 108,
+                    "avaliable": 13
                 },
                 {
                     "id": 195737,
@@ -87410,10 +88341,10 @@
             "performance_stats": {
                 "total_shows": 16,
                 "total_seats": 3366,
-                "tickets_sold": 2698,
-                "unsold_seats": 668,
+                "tickets_sold": 2700,
+                "unsold_seats": 666,
                 "occupancy_rate": "80.2%",
-                "total_revenue_hkd": 411805
+                "total_revenue_hkd": 412145
             },
             "shows": [
                 {
@@ -87459,8 +88390,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 210,
-                    "avaliable": 63
+                    "sold": 211,
+                    "avaliable": 62
                 },
                 {
                     "id": 167784,
@@ -87669,8 +88600,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 127,
-                    "avaliable": 19
+                    "sold": 128,
+                    "avaliable": 18
                 },
                 {
                     "id": 167944,
@@ -88634,10 +89565,10 @@
             "performance_stats": {
                 "total_shows": 13,
                 "total_seats": 1547,
-                "tickets_sold": 52,
-                "unsold_seats": 1495,
+                "tickets_sold": 53,
+                "unsold_seats": 1494,
                 "occupancy_rate": "3.4%",
-                "total_revenue_hkd": 4800
+                "total_revenue_hkd": 4860
             },
             "shows": [
                 {
@@ -88682,8 +89613,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 9,
-                    "avaliable": 110
+                    "sold": 10,
+                    "avaliable": 109
                 },
                 {
                     "id": 202810,
@@ -89277,10 +90208,10 @@
             "performance_stats": {
                 "total_shows": 5,
                 "total_seats": 595,
-                "tickets_sold": 230,
-                "unsold_seats": 365,
-                "occupancy_rate": "38.7%",
-                "total_revenue_hkd": 27600
+                "tickets_sold": 232,
+                "unsold_seats": 363,
+                "occupancy_rate": "39.0%",
+                "total_revenue_hkd": 27840
             },
             "shows": [
                 {
@@ -89323,7 +90254,7 @@
                         },
                         "parent": null
                     },
-                    "note": "$a:1:props:children:props:shows:978:note",
+                    "note": "$a:1:props:children:props:shows:981:note",
                     "sold": 71,
                     "avaliable": 48
                 },
@@ -89367,9 +90298,9 @@
                         },
                         "parent": null
                     },
-                    "note": "$a:1:props:children:props:shows:978:note",
-                    "sold": 11,
-                    "avaliable": 108
+                    "note": "$a:1:props:children:props:shows:981:note",
+                    "sold": 12,
+                    "avaliable": 107
                 },
                 {
                     "id": 200241,
@@ -89411,7 +90342,7 @@
                         },
                         "parent": null
                     },
-                    "note": "$a:1:props:children:props:shows:978:note",
+                    "note": "$a:1:props:children:props:shows:981:note",
                     "sold": 74,
                     "avaliable": 45
                 },
@@ -89455,9 +90386,9 @@
                         },
                         "parent": null
                     },
-                    "note": "$a:1:props:children:props:shows:978:note",
-                    "sold": 3,
-                    "avaliable": 116
+                    "note": "$a:1:props:children:props:shows:981:note",
+                    "sold": 4,
+                    "avaliable": 115
                 },
                 {
                     "id": 200242,
@@ -89499,7 +90430,7 @@
                         },
                         "parent": null
                     },
-                    "note": "$a:1:props:children:props:shows:978:note",
+                    "note": "$a:1:props:children:props:shows:981:note",
                     "sold": 71,
                     "avaliable": 48
                 }
@@ -89627,7 +90558,7 @@
                         },
                         "parent": null
                     },
-                    "note": "$a:1:props:children:props:shows:978:note",
+                    "note": "$a:1:props:children:props:shows:981:note",
                     "sold": 80,
                     "avaliable": 39
                 },
@@ -89671,7 +90602,7 @@
                         },
                         "parent": null
                     },
-                    "note": "$a:1:props:children:props:shows:978:note",
+                    "note": "$a:1:props:children:props:shows:981:note",
                     "sold": 70,
                     "avaliable": 49
                 },
@@ -89715,7 +90646,7 @@
                         },
                         "parent": null
                     },
-                    "note": "$a:1:props:children:props:shows:978:note",
+                    "note": "$a:1:props:children:props:shows:981:note",
                     "sold": 77,
                     "avaliable": 42
                 }
@@ -89797,10 +90728,10 @@
             "performance_stats": {
                 "total_shows": 6,
                 "total_seats": 714,
-                "tickets_sold": 293,
-                "unsold_seats": 421,
-                "occupancy_rate": "41.0%",
-                "total_revenue_hkd": 29300
+                "tickets_sold": 301,
+                "unsold_seats": 413,
+                "occupancy_rate": "42.2%",
+                "total_revenue_hkd": 30100
             },
             "shows": [
                 {
@@ -89851,8 +90782,8 @@
                         "createTime": "2026-01-18T00:32:20.733Z",
                         "updateTime": "2026-01-18T00:32:20.785Z"
                     },
-                    "sold": 82,
-                    "avaliable": 37
+                    "sold": 88,
+                    "avaliable": 31
                 },
                 {
                     "id": 198524,
@@ -89894,7 +90825,7 @@
                         },
                         "parent": null
                     },
-                    "note": "$a:1:props:children:props:shows:978:note",
+                    "note": "$a:1:props:children:props:shows:981:note",
                     "sold": 68,
                     "avaliable": 51
                 },
@@ -89938,9 +90869,9 @@
                         },
                         "parent": null
                     },
-                    "note": "$a:1:props:children:props:shows:978:note",
-                    "sold": 59,
-                    "avaliable": 60
+                    "note": "$a:1:props:children:props:shows:981:note",
+                    "sold": 61,
+                    "avaliable": 58
                 },
                 {
                     "id": 200238,
@@ -89982,7 +90913,7 @@
                         },
                         "parent": null
                     },
-                    "note": "$a:1:props:children:props:shows:978:note",
+                    "note": "$a:1:props:children:props:shows:981:note",
                     "sold": 54,
                     "avaliable": 65
                 },
@@ -90026,7 +90957,7 @@
                         },
                         "parent": null
                     },
-                    "note": "$a:1:props:children:props:shows:978:note",
+                    "note": "$a:1:props:children:props:shows:981:note",
                     "sold": 3,
                     "avaliable": 116
                 },
@@ -90070,7 +91001,7 @@
                         },
                         "parent": null
                     },
-                    "note": "$a:1:props:children:props:shows:978:note",
+                    "note": "$a:1:props:children:props:shows:981:note",
                     "sold": 27,
                     "avaliable": 92
                 }
@@ -90152,10 +91083,10 @@
             "performance_stats": {
                 "total_shows": 3,
                 "total_seats": 357,
-                "tickets_sold": 140,
-                "unsold_seats": 217,
-                "occupancy_rate": "39.2%",
-                "total_revenue_hkd": 14000
+                "tickets_sold": 143,
+                "unsold_seats": 214,
+                "occupancy_rate": "40.1%",
+                "total_revenue_hkd": 14300
             },
             "shows": [
                 {
@@ -90198,7 +91129,7 @@
                         },
                         "parent": null
                     },
-                    "note": "$a:1:props:children:props:shows:978:note",
+                    "note": "$a:1:props:children:props:shows:981:note",
                     "sold": 55,
                     "avaliable": 64
                 },
@@ -90242,9 +91173,9 @@
                         },
                         "parent": null
                     },
-                    "note": "$a:1:props:children:props:shows:978:note",
-                    "sold": 54,
-                    "avaliable": 65
+                    "note": "$a:1:props:children:props:shows:981:note",
+                    "sold": 57,
+                    "avaliable": 62
                 },
                 {
                     "id": 201422,
@@ -90286,7 +91217,7 @@
                         },
                         "parent": null
                     },
-                    "note": "$a:1:props:children:props:shows:978:note",
+                    "note": "$a:1:props:children:props:shows:981:note",
                     "sold": 31,
                     "avaliable": 88
                 }
@@ -90674,10 +91605,10 @@
             "performance_stats": {
                 "total_shows": 2,
                 "total_seats": 139,
-                "tickets_sold": 8,
-                "unsold_seats": 131,
-                "occupancy_rate": "5.8%",
-                "total_revenue_hkd": 2320
+                "tickets_sold": 9,
+                "unsold_seats": 130,
+                "occupancy_rate": "6.5%",
+                "total_revenue_hkd": 2610
             },
             "shows": [
                 {
@@ -90761,8 +91692,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 2,
-                    "avaliable": 56
+                    "sold": 3,
+                    "avaliable": 55
                 }
             ]
         },
@@ -90950,10 +91881,10 @@
             "performance_stats": {
                 "total_shows": 2,
                 "total_seats": 238,
-                "tickets_sold": 81,
-                "unsold_seats": 157,
-                "occupancy_rate": "34.0%",
-                "total_revenue_hkd": 12150
+                "tickets_sold": 83,
+                "unsold_seats": 155,
+                "occupancy_rate": "34.9%",
+                "total_revenue_hkd": 12450
             },
             "shows": [
                 {
@@ -90996,7 +91927,7 @@
                         },
                         "parent": null
                     },
-                    "note": "$a:1:props:children:props:shows:2405:note",
+                    "note": "$a:1:props:children:props:shows:2430:note",
                     "sold": 56,
                     "avaliable": 63
                 },
@@ -91040,9 +91971,9 @@
                         },
                         "parent": null
                     },
-                    "note": "$a:1:props:children:props:shows:2405:note",
-                    "sold": 25,
-                    "avaliable": 94
+                    "note": "$a:1:props:children:props:shows:2430:note",
+                    "sold": 27,
+                    "avaliable": 92
                 }
             ]
         },
@@ -91850,7 +92781,7 @@
                         },
                         "parent": null
                     },
-                    "note": "$a:1:props:children:props:shows:2405:note",
+                    "note": "$a:1:props:children:props:shows:2430:note",
                     "sold": 53,
                     "avaliable": 66
                 }
@@ -91970,7 +92901,7 @@
                         },
                         "parent": null
                     },
-                    "note": "$a:1:props:children:props:shows:2405:note",
+                    "note": "$a:1:props:children:props:shows:2430:note",
                     "sold": 56,
                     "avaliable": 63
                 }
@@ -92090,7 +93021,7 @@
                         },
                         "parent": null
                     },
-                    "note": "$a:1:props:children:props:shows:2405:note",
+                    "note": "$a:1:props:children:props:shows:2430:note",
                     "sold": 43,
                     "avaliable": 76
                 }
@@ -92322,10 +93253,10 @@
             "performance_stats": {
                 "total_shows": 1,
                 "total_seats": 119,
-                "tickets_sold": 74,
-                "unsold_seats": 45,
-                "occupancy_rate": "62.2%",
-                "total_revenue_hkd": 11100
+                "tickets_sold": 76,
+                "unsold_seats": 43,
+                "occupancy_rate": "63.9%",
+                "total_revenue_hkd": 11400
             },
             "shows": [
                 {
@@ -92368,9 +93299,9 @@
                         },
                         "parent": null
                     },
-                    "note": "$a:1:props:children:props:shows:2405:note",
-                    "sold": 74,
-                    "avaliable": 45
+                    "note": "$a:1:props:children:props:shows:2430:note",
+                    "sold": 76,
+                    "avaliable": 43
                 }
             ]
         },
@@ -92812,7 +93743,7 @@
                         },
                         "parent": null
                     },
-                    "note": "$a:1:props:children:props:shows:2405:note",
+                    "note": "$a:1:props:children:props:shows:2430:note",
                     "sold": 81,
                     "avaliable": 38
                 },
@@ -92856,7 +93787,7 @@
                         },
                         "parent": null
                     },
-                    "note": "$a:1:props:children:props:shows:2405:note",
+                    "note": "$a:1:props:children:props:shows:2430:note",
                     "sold": 61,
                     "avaliable": 58
                 }
@@ -93474,7 +94405,7 @@
                         },
                         "parent": null
                     },
-                    "note": "$a:1:props:children:props:shows:2405:note",
+                    "note": "$a:1:props:children:props:shows:2430:note",
                     "sold": 51,
                     "avaliable": 68
                 }
@@ -93602,7 +94533,7 @@
                         },
                         "parent": null
                     },
-                    "note": "$a:1:props:children:props:shows:2405:note",
+                    "note": "$a:1:props:children:props:shows:2430:note",
                     "sold": 42,
                     "avaliable": 77
                 }
@@ -94400,7 +95331,7 @@
                         },
                         "parent": null
                     },
-                    "note": "$a:1:props:children:props:shows:2405:note",
+                    "note": "$a:1:props:children:props:shows:2430:note",
                     "sold": 111,
                     "avaliable": 8
                 }
@@ -94688,10 +95619,10 @@
             "performance_stats": {
                 "total_shows": 3,
                 "total_seats": 190,
-                "tickets_sold": 156,
-                "unsold_seats": 34,
-                "occupancy_rate": "82.1%",
-                "total_revenue_hkd": 17160
+                "tickets_sold": 157,
+                "unsold_seats": 33,
+                "occupancy_rate": "82.6%",
+                "total_revenue_hkd": 17270
             },
             "shows": [
                 {
@@ -94817,8 +95748,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 42,
-                    "avaliable": 16
+                    "sold": 43,
+                    "avaliable": 15
                 }
             ]
         },
@@ -95316,10 +96247,10 @@
             "performance_stats": {
                 "total_shows": 1,
                 "total_seats": 119,
-                "tickets_sold": 26,
-                "unsold_seats": 93,
-                "occupancy_rate": "21.8%",
-                "total_revenue_hkd": 2860
+                "tickets_sold": 29,
+                "unsold_seats": 90,
+                "occupancy_rate": "24.4%",
+                "total_revenue_hkd": 3190
             },
             "shows": [
                 {
@@ -95363,8 +96294,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 26,
-                    "avaliable": 93
+                    "sold": 29,
+                    "avaliable": 90
                 }
             ]
         },
@@ -95612,10 +96543,10 @@
             "performance_stats": {
                 "total_shows": 3,
                 "total_seats": 357,
-                "tickets_sold": 197,
-                "unsold_seats": 160,
-                "occupancy_rate": "55.2%",
-                "total_revenue_hkd": 37036
+                "tickets_sold": 199,
+                "unsold_seats": 158,
+                "occupancy_rate": "55.7%",
+                "total_revenue_hkd": 37412
             },
             "shows": [
                 {
@@ -95699,8 +96630,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 55,
-                    "avaliable": 64
+                    "sold": 56,
+                    "avaliable": 63
                 },
                 {
                     "id": 200420,
@@ -95741,8 +96672,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 78,
-                    "avaliable": 41
+                    "sold": 79,
+                    "avaliable": 40
                 }
             ]
         },
@@ -96294,10 +97225,10 @@
             "performance_stats": {
                 "total_shows": 2,
                 "total_seats": 238,
-                "tickets_sold": 97,
-                "unsold_seats": 141,
-                "occupancy_rate": "40.8%",
-                "total_revenue_hkd": 9700
+                "tickets_sold": 104,
+                "unsold_seats": 134,
+                "occupancy_rate": "43.7%",
+                "total_revenue_hkd": 10400
             },
             "shows": [
                 {
@@ -96341,8 +97272,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 56,
-                    "avaliable": 63
+                    "sold": 59,
+                    "avaliable": 60
                 },
                 {
                     "id": 200484,
@@ -96385,8 +97316,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 41,
-                    "avaliable": 78
+                    "sold": 45,
+                    "avaliable": 74
                 }
             ]
         },
@@ -96632,10 +97563,10 @@
             "performance_stats": {
                 "total_shows": 1,
                 "total_seats": 119,
-                "tickets_sold": 24,
-                "unsold_seats": 95,
-                "occupancy_rate": "20.2%",
-                "total_revenue_hkd": 2400
+                "tickets_sold": 26,
+                "unsold_seats": 93,
+                "occupancy_rate": "21.8%",
+                "total_revenue_hkd": 2600
             },
             "shows": [
                 {
@@ -96677,8 +97608,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 24,
-                    "avaliable": 95
+                    "sold": 26,
+                    "avaliable": 93
                 }
             ]
         },
@@ -97364,10 +98295,10 @@
             "performance_stats": {
                 "total_shows": 7,
                 "total_seats": 833,
-                "tickets_sold": 514,
-                "unsold_seats": 319,
-                "occupancy_rate": "61.7%",
-                "total_revenue_hkd": 51400
+                "tickets_sold": 515,
+                "unsold_seats": 318,
+                "occupancy_rate": "61.8%",
+                "total_revenue_hkd": 51500
             },
             "shows": [
                 {
@@ -97455,8 +98386,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 97,
-                    "avaliable": 22
+                    "sold": 98,
+                    "avaliable": 21
                 },
                 {
                     "id": 185571,
@@ -97748,10 +98679,10 @@
             "performance_stats": {
                 "total_shows": 7,
                 "total_seats": 833,
-                "tickets_sold": 461,
-                "unsold_seats": 372,
-                "occupancy_rate": "55.3%",
-                "total_revenue_hkd": 46100
+                "tickets_sold": 464,
+                "unsold_seats": 369,
+                "occupancy_rate": "55.7%",
+                "total_revenue_hkd": 46400
             },
             "shows": [
                 {
@@ -97883,8 +98814,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 21,
-                    "avaliable": 98
+                    "sold": 23,
+                    "avaliable": 96
                 },
                 {
                     "id": 197752,
@@ -98015,8 +98946,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 76,
-                    "avaliable": 43
+                    "sold": 77,
+                    "avaliable": 42
                 },
                 {
                     "id": 197754,
@@ -98300,12 +99231,12 @@
                 "poster_url": "https://www.cinema.com.hk/revamp/html/images/movie/programlD_cc2a8ef0-340a-471e-a895-a6ace9a817f8.jpg"
             },
             "performance_stats": {
-                "total_shows": 20,
-                "total_seats": 2586,
-                "tickets_sold": 351,
-                "unsold_seats": 2235,
-                "occupancy_rate": "13.6%",
-                "total_revenue_hkd": 23140
+                "total_shows": 22,
+                "total_seats": 2822,
+                "tickets_sold": 355,
+                "unsold_seats": 2467,
+                "occupancy_rate": "12.6%",
+                "total_revenue_hkd": 23380
             },
             "shows": [
                 {
@@ -98395,8 +99326,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 75,
-                    "avaliable": 33
+                    "sold": 77,
+                    "avaliable": 31
                 },
                 {
                     "id": 202755,
@@ -98837,8 +99768,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 6,
-                    "avaliable": 123
+                    "sold": 8,
+                    "avaliable": 121
                 },
                 {
                     "id": 203012,
@@ -98884,6 +99815,51 @@
                     "note": null,
                     "sold": 9,
                     "avaliable": 151
+                },
+                {
+                    "id": 203227,
+                    "freeSeating": false,
+                    "published": true,
+                    "hold": false,
+                    "publishTime": null,
+                    "date": "2026-12-19T00:00:00.000Z",
+                    "time": "2026-12-19T01:05:00.000Z",
+                    "price": 60,
+                    "fbPrice": 0,
+                    "tags": [
+                        "é ­å ´",
+                        "æ©å ´"
+                    ],
+                    "useManualTags": false,
+                    "manualTags": [],
+                    "seats": 118,
+                    "seatsHold": 8,
+                    "house": {
+                        "id": 79
+                    },
+                    "site": {
+                        "id": 6
+                    },
+                    "movie": {
+                        "id": 1519,
+                        "extId": "",
+                        "seq": 0,
+                        "subseq": 0,
+                        "category": "I",
+                        "category2": null,
+                        "dialect": "Cantonese",
+                        "dialect_lang": "{\"en\":\"Cantonese\",\"zh_hk\":\"ç²µèª\"}",
+                        "attr1": null,
+                        "attr2": null,
+                        "attr3": null,
+                        "attr4": null,
+                        "attr5": null,
+                        "note": null,
+                        "parent": null
+                    },
+                    "note": null,
+                    "sold": 0,
+                    "avaliable": 118
                 },
                 {
                     "id": 203077,
@@ -99157,6 +100133,51 @@
                     "avaliable": 193
                 },
                 {
+                    "id": 203212,
+                    "freeSeating": false,
+                    "published": true,
+                    "hold": false,
+                    "publishTime": null,
+                    "date": "2026-12-20T00:00:00.000Z",
+                    "time": "2026-12-20T01:05:00.000Z",
+                    "price": 60,
+                    "fbPrice": 0,
+                    "tags": [
+                        "é ­å ´",
+                        "æ©å ´"
+                    ],
+                    "useManualTags": false,
+                    "manualTags": [],
+                    "seats": 118,
+                    "seatsHold": 8,
+                    "house": {
+                        "id": 79
+                    },
+                    "site": {
+                        "id": 6
+                    },
+                    "movie": {
+                        "id": 1519,
+                        "extId": "",
+                        "seq": 0,
+                        "subseq": 0,
+                        "category": "I",
+                        "category2": null,
+                        "dialect": "Cantonese",
+                        "dialect_lang": "{\"en\":\"Cantonese\",\"zh_hk\":\"ç²µèª\"}",
+                        "attr1": null,
+                        "attr2": null,
+                        "attr3": null,
+                        "attr4": null,
+                        "attr5": null,
+                        "note": null,
+                        "parent": null
+                    },
+                    "note": null,
+                    "sold": 0,
+                    "avaliable": 118
+                },
+                {
                     "id": 203065,
                     "freeSeating": false,
                     "published": true,
@@ -99401,10 +100422,10 @@
             "performance_stats": {
                 "total_shows": 1,
                 "total_seats": 119,
-                "tickets_sold": 27,
-                "unsold_seats": 92,
-                "occupancy_rate": "22.7%",
-                "total_revenue_hkd": 2700
+                "tickets_sold": 28,
+                "unsold_seats": 91,
+                "occupancy_rate": "23.5%",
+                "total_revenue_hkd": 2800
             },
             "shows": [
                 {
@@ -99446,8 +100467,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 27,
-                    "avaliable": 92
+                    "sold": 28,
+                    "avaliable": 91
                 }
             ]
         },
@@ -100091,10 +101112,10 @@
             "performance_stats": {
                 "total_shows": 5,
                 "total_seats": 595,
-                "tickets_sold": 216,
-                "unsold_seats": 379,
-                "occupancy_rate": "36.3%",
-                "total_revenue_hkd": 21600
+                "tickets_sold": 217,
+                "unsold_seats": 378,
+                "occupancy_rate": "36.5%",
+                "total_revenue_hkd": 21700
             },
             "shows": [
                 {
@@ -100138,8 +101159,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 51,
-                    "avaliable": 68
+                    "sold": 52,
+                    "avaliable": 67
                 },
                 {
                     "id": 185556,
@@ -100984,10 +102005,10 @@
             "performance_stats": {
                 "total_shows": 9,
                 "total_seats": 949,
-                "tickets_sold": 62,
-                "unsold_seats": 887,
-                "occupancy_rate": "6.5%",
-                "total_revenue_hkd": 9750
+                "tickets_sold": 65,
+                "unsold_seats": 884,
+                "occupancy_rate": "6.8%",
+                "total_revenue_hkd": 10230
             },
             "shows": [
                 {
@@ -101119,8 +102140,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 4,
-                    "avaliable": 115
+                    "sold": 5,
+                    "avaliable": 114
                 },
                 {
                     "id": 202868,
@@ -101161,8 +102182,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 8,
-                    "avaliable": 50
+                    "sold": 10,
+                    "avaliable": 48
                 },
                 {
                     "id": 202808,
@@ -102059,12 +103080,12 @@
                 "poster_url": "https://www.cinema.com.hk/revamp/html/images/movie/programIF_98686d56-c004-4972-a14f-1324c627293f.jpg"
             },
             "performance_stats": {
-                "total_shows": 4,
-                "total_seats": 496,
-                "tickets_sold": 1,
-                "unsold_seats": 495,
-                "occupancy_rate": "0.2%",
-                "total_revenue_hkd": 60
+                "total_shows": 5,
+                "total_seats": 612,
+                "tickets_sold": 3,
+                "unsold_seats": 609,
+                "occupancy_rate": "0.5%",
+                "total_revenue_hkd": 180
             },
             "shows": [
                 {
@@ -102109,8 +103130,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 1,
-                    "avaliable": 107
+                    "sold": 2,
+                    "avaliable": 106
                 },
                 {
                     "id": 203025,
@@ -102154,8 +103175,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 0,
-                    "avaliable": 108
+                    "sold": 1,
+                    "avaliable": 107
                 },
                 {
                     "id": 203078,
@@ -102201,6 +103222,51 @@
                     "note": null,
                     "sold": 0,
                     "avaliable": 140
+                },
+                {
+                    "id": 203233,
+                    "freeSeating": false,
+                    "published": true,
+                    "hold": false,
+                    "publishTime": null,
+                    "date": "2026-12-19T00:00:00.000Z",
+                    "time": "2026-12-19T01:00:00.000Z",
+                    "price": 60,
+                    "fbPrice": 0,
+                    "tags": [
+                        "é ­å ´",
+                        "æ©å ´"
+                    ],
+                    "useManualTags": false,
+                    "manualTags": [],
+                    "seats": 116,
+                    "seatsHold": 8,
+                    "house": {
+                        "id": 75
+                    },
+                    "site": {
+                        "id": 6
+                    },
+                    "movie": {
+                        "id": 1646,
+                        "extId": "",
+                        "seq": 0,
+                        "subseq": 0,
+                        "category": "I",
+                        "category2": null,
+                        "dialect": "Japanese",
+                        "dialect_lang": "{\"en\":\"Japanese\",\"zh_hk\":\"æ¥èª\"}",
+                        "attr1": null,
+                        "attr2": null,
+                        "attr3": null,
+                        "attr4": null,
+                        "attr5": null,
+                        "note": null,
+                        "parent": null
+                    },
+                    "note": null,
+                    "sold": 0,
+                    "avaliable": 116
                 },
                 {
                     "id": 203089,
@@ -102325,10 +103391,10 @@
             "performance_stats": {
                 "total_shows": 13,
                 "total_seats": 1427,
-                "tickets_sold": 187,
-                "unsold_seats": 1240,
-                "occupancy_rate": "13.1%",
-                "total_revenue_hkd": 21780
+                "tickets_sold": 190,
+                "unsold_seats": 1237,
+                "occupancy_rate": "13.3%",
+                "total_revenue_hkd": 22150
             },
             "shows": [
                 {
@@ -102371,7 +103437,7 @@
                         },
                         "parent": null
                     },
-                    "note": "$a:1:props:children:props:shows:164:note",
+                    "note": "$a:1:props:children:props:shows:158:note",
                     "sold": 28,
                     "avaliable": 91
                 },
@@ -102415,7 +103481,7 @@
                         },
                         "parent": null
                     },
-                    "note": "$a:1:props:children:props:shows:164:note",
+                    "note": "$a:1:props:children:props:shows:158:note",
                     "sold": 7,
                     "avaliable": 92
                 },
@@ -102459,9 +103525,9 @@
                         },
                         "parent": null
                     },
-                    "note": "$a:1:props:children:props:shows:164:note",
-                    "sold": 29,
-                    "avaliable": 84
+                    "note": "$a:1:props:children:props:shows:158:note",
+                    "sold": 31,
+                    "avaliable": 82
                 },
                 {
                     "id": 199474,
@@ -102503,7 +103569,7 @@
                         },
                         "parent": null
                     },
-                    "note": "$a:1:props:children:props:shows:164:note",
+                    "note": "$a:1:props:children:props:shows:158:note",
                     "sold": 14,
                     "avaliable": 99
                 },
@@ -102547,7 +103613,7 @@
                         },
                         "parent": null
                     },
-                    "note": "$a:1:props:children:props:shows:164:note",
+                    "note": "$a:1:props:children:props:shows:158:note",
                     "sold": 19,
                     "avaliable": 80
                 },
@@ -102591,7 +103657,7 @@
                         },
                         "parent": null
                     },
-                    "note": "$a:1:props:children:props:shows:164:note",
+                    "note": "$a:1:props:children:props:shows:158:note",
                     "sold": 28,
                     "avaliable": 91
                 },
@@ -102635,7 +103701,7 @@
                         },
                         "parent": null
                     },
-                    "note": "$a:1:props:children:props:shows:164:note",
+                    "note": "$a:1:props:children:props:shows:158:note",
                     "sold": 0,
                     "avaliable": 127
                 },
@@ -102679,7 +103745,7 @@
                         },
                         "parent": null
                     },
-                    "note": "$a:1:props:children:props:shows:164:note",
+                    "note": "$a:1:props:children:props:shows:158:note",
                     "sold": 10,
                     "avaliable": 89
                 },
@@ -102723,9 +103789,9 @@
                         },
                         "parent": null
                     },
-                    "note": "$a:1:props:children:props:shows:164:note",
-                    "sold": 0,
-                    "avaliable": 127
+                    "note": "$a:1:props:children:props:shows:158:note",
+                    "sold": 1,
+                    "avaliable": 126
                 },
                 {
                     "id": 199480,
@@ -102767,7 +103833,7 @@
                         },
                         "parent": null
                     },
-                    "note": "$a:1:props:children:props:shows:164:note",
+                    "note": "$a:1:props:children:props:shows:158:note",
                     "sold": 19,
                     "avaliable": 62
                 },
@@ -102811,7 +103877,7 @@
                         },
                         "parent": null
                     },
-                    "note": "$a:1:props:children:props:shows:164:note",
+                    "note": "$a:1:props:children:props:shows:158:note",
                     "sold": 11,
                     "avaliable": 102
                 },
@@ -102855,7 +103921,7 @@
                         },
                         "parent": null
                     },
-                    "note": "$a:1:props:children:props:shows:164:note",
+                    "note": "$a:1:props:children:props:shows:158:note",
                     "sold": 3,
                     "avaliable": 96
                 },
@@ -102899,7 +103965,7 @@
                         },
                         "parent": null
                     },
-                    "note": "$a:1:props:children:props:shows:164:note",
+                    "note": "$a:1:props:children:props:shows:158:note",
                     "sold": 19,
                     "avaliable": 100
                 }
@@ -102981,10 +104047,10 @@
             "performance_stats": {
                 "total_shows": 12,
                 "total_seats": 1087,
-                "tickets_sold": 37,
-                "unsold_seats": 1050,
-                "occupancy_rate": "3.4%",
-                "total_revenue_hkd": 2840
+                "tickets_sold": 41,
+                "unsold_seats": 1046,
+                "occupancy_rate": "3.8%",
+                "total_revenue_hkd": 3250
             },
             "shows": [
                 {
@@ -103158,8 +104224,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 2,
-                    "avaliable": 72
+                    "sold": 5,
+                    "avaliable": 69
                 },
                 {
                     "id": 202716,
@@ -103293,8 +104359,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 8,
-                    "avaliable": 73
+                    "sold": 9,
+                    "avaliable": 72
                 },
                 {
                     "id": 202883,
@@ -105114,10 +106180,10 @@
             "performance_stats": {
                 "total_shows": 3,
                 "total_seats": 357,
-                "tickets_sold": 50,
-                "unsold_seats": 307,
-                "occupancy_rate": "14.0%",
-                "total_revenue_hkd": 5000
+                "tickets_sold": 51,
+                "unsold_seats": 306,
+                "occupancy_rate": "14.3%",
+                "total_revenue_hkd": 5100
             },
             "shows": [
                 {
@@ -105211,7 +106277,7 @@
                         },
                         "parent": null
                     },
-                    "note": "$a:1:props:children:props:shows:164:note",
+                    "note": "$a:1:props:children:props:shows:158:note",
                     "sold": 12,
                     "avaliable": 107
                 },
@@ -105255,9 +106321,9 @@
                         },
                         "parent": null
                     },
-                    "note": "$a:1:props:children:props:shows:164:note",
-                    "sold": 15,
-                    "avaliable": 104
+                    "note": "$a:1:props:children:props:shows:158:note",
+                    "sold": 16,
+                    "avaliable": 103
                 }
             ]
         },
@@ -105452,15 +106518,15 @@
                 "attr4": null,
                 "attr5": null,
                 "note": null,
-                "maxTime": "2026-12-18T01:00:00.000Z",
+                "maxTime": "2026-12-20T01:00:00.000Z",
                 "poster_url": "https://www.cinema.com.hk/revamp/html/images/movie/programmE_1fb1e993-be58-4b93-8a34-519264c3d305.jpg"
             },
             "performance_stats": {
-                "total_shows": 1,
-                "total_seats": 202,
+                "total_shows": 3,
+                "total_seats": 782,
                 "tickets_sold": 3,
-                "unsold_seats": 199,
-                "occupancy_rate": "1.5%",
+                "unsold_seats": 779,
+                "occupancy_rate": "0.4%",
                 "total_revenue_hkd": 180
             },
             "shows": [
@@ -105508,6 +106574,96 @@
                     "note": null,
                     "sold": 3,
                     "avaliable": 199
+                },
+                {
+                    "id": 203223,
+                    "freeSeating": false,
+                    "published": true,
+                    "hold": false,
+                    "publishTime": null,
+                    "date": "2026-12-19T00:00:00.000Z",
+                    "time": "2026-12-19T01:00:00.000Z",
+                    "price": 60,
+                    "fbPrice": 0,
+                    "tags": [
+                        "é ­å ´",
+                        "æ©å ´"
+                    ],
+                    "useManualTags": false,
+                    "manualTags": [],
+                    "seats": 290,
+                    "seatsHold": 16,
+                    "house": {
+                        "id": 76
+                    },
+                    "site": {
+                        "id": 6
+                    },
+                    "movie": {
+                        "id": 1572,
+                        "extId": "",
+                        "seq": 0,
+                        "subseq": 0,
+                        "category": "I",
+                        "category2": null,
+                        "dialect": "Japanese",
+                        "dialect_lang": "{\"en\":\"Japanese\",\"zh_hk\":\"æ¥èª\"}",
+                        "attr1": null,
+                        "attr2": null,
+                        "attr3": null,
+                        "attr4": null,
+                        "attr5": null,
+                        "note": null,
+                        "parent": null
+                    },
+                    "note": null,
+                    "sold": 0,
+                    "avaliable": 290
+                },
+                {
+                    "id": 203208,
+                    "freeSeating": false,
+                    "published": true,
+                    "hold": false,
+                    "publishTime": null,
+                    "date": "2026-12-20T00:00:00.000Z",
+                    "time": "2026-12-20T01:00:00.000Z",
+                    "price": 60,
+                    "fbPrice": 0,
+                    "tags": [
+                        "é ­å ´",
+                        "æ©å ´"
+                    ],
+                    "useManualTags": false,
+                    "manualTags": [],
+                    "seats": 290,
+                    "seatsHold": 16,
+                    "house": {
+                        "id": 76
+                    },
+                    "site": {
+                        "id": 6
+                    },
+                    "movie": {
+                        "id": 1572,
+                        "extId": "",
+                        "seq": 0,
+                        "subseq": 0,
+                        "category": "I",
+                        "category2": null,
+                        "dialect": "Japanese",
+                        "dialect_lang": "{\"en\":\"Japanese\",\"zh_hk\":\"æ¥èª\"}",
+                        "attr1": null,
+                        "attr2": null,
+                        "attr3": null,
+                        "attr4": null,
+                        "attr5": null,
+                        "note": null,
+                        "parent": null
+                    },
+                    "note": null,
+                    "sold": 0,
+                    "avaliable": 290
                 }
             ]
         },
@@ -105867,10 +107023,10 @@
             "performance_stats": {
                 "total_shows": 3,
                 "total_seats": 357,
-                "tickets_sold": 56,
-                "unsold_seats": 301,
-                "occupancy_rate": "15.7%",
-                "total_revenue_hkd": 5600
+                "tickets_sold": 57,
+                "unsold_seats": 300,
+                "occupancy_rate": "16.0%",
+                "total_revenue_hkd": 5700
             },
             "shows": [
                 {
@@ -105914,8 +107070,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 9,
-                    "avaliable": 110
+                    "sold": 10,
+                    "avaliable": 109
                 },
                 {
                     "id": 197855,
@@ -106445,10 +107601,10 @@
             "performance_stats": {
                 "total_shows": 3,
                 "total_seats": 357,
-                "tickets_sold": 40,
-                "unsold_seats": 317,
-                "occupancy_rate": "11.2%",
-                "total_revenue_hkd": 4000
+                "tickets_sold": 41,
+                "unsold_seats": 316,
+                "occupancy_rate": "11.5%",
+                "total_revenue_hkd": 4100
             },
             "shows": [
                 {
@@ -106536,8 +107692,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 11,
-                    "avaliable": 108
+                    "sold": 12,
+                    "avaliable": 107
                 },
                 {
                     "id": 197850,
@@ -106666,10 +107822,10 @@
             "performance_stats": {
                 "total_shows": 12,
                 "total_seats": 1261,
-                "tickets_sold": 73,
-                "unsold_seats": 1188,
-                "occupancy_rate": "5.8%",
-                "total_revenue_hkd": 8680
+                "tickets_sold": 78,
+                "unsold_seats": 1183,
+                "occupancy_rate": "6.2%",
+                "total_revenue_hkd": 9330
             },
             "shows": [
                 {
@@ -106885,8 +108041,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 3,
-                    "avaliable": 116
+                    "sold": 5,
+                    "avaliable": 114
                 },
                 {
                     "id": 202812,
@@ -107185,8 +108341,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 9,
-                    "avaliable": 110
+                    "sold": 12,
+                    "avaliable": 107
                 }
             ]
         },
@@ -107256,10 +108412,10 @@
             "performance_stats": {
                 "total_shows": 2,
                 "total_seats": 238,
-                "tickets_sold": 133,
-                "unsold_seats": 105,
-                "occupancy_rate": "55.9%",
-                "total_revenue_hkd": 14630
+                "tickets_sold": 134,
+                "unsold_seats": 104,
+                "occupancy_rate": "56.3%",
+                "total_revenue_hkd": 14740
             },
             "shows": [
                 {
@@ -107345,8 +108501,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 45,
-                    "avaliable": 74
+                    "sold": 46,
+                    "avaliable": 73
                 }
             ]
         },
@@ -107418,10 +108574,10 @@
             "performance_stats": {
                 "total_shows": 3,
                 "total_seats": 357,
-                "tickets_sold": 102,
-                "unsold_seats": 255,
-                "occupancy_rate": "28.6%",
-                "total_revenue_hkd": 10200
+                "tickets_sold": 103,
+                "unsold_seats": 254,
+                "occupancy_rate": "28.9%",
+                "total_revenue_hkd": 10300
             },
             "shows": [
                 {
@@ -107553,8 +108709,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 11,
-                    "avaliable": 108
+                    "sold": 12,
+                    "avaliable": 107
                 }
             ]
         },
@@ -107632,10 +108788,10 @@
             "performance_stats": {
                 "total_shows": 10,
                 "total_seats": 1645,
-                "tickets_sold": 7,
-                "unsold_seats": 1638,
-                "occupancy_rate": "0.4%",
-                "total_revenue_hkd": 520
+                "tickets_sold": 9,
+                "unsold_seats": 1636,
+                "occupancy_rate": "0.5%",
+                "total_revenue_hkd": 740
             },
             "shows": [
                 {
@@ -107767,8 +108923,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 2,
-                    "avaliable": 125
+                    "sold": 4,
+                    "avaliable": 123
                 },
                 {
                     "id": 202733,
@@ -108504,7 +109660,7 @@
                         },
                         "parent": null
                     },
-                    "note": "$a:1:props:children:props:shows:309:note",
+                    "note": "$a:1:props:children:props:shows:303:note",
                     "sold": 23,
                     "avaliable": 104
                 }
@@ -108591,10 +109747,10 @@
             "performance_stats": {
                 "total_shows": 13,
                 "total_seats": 1547,
-                "tickets_sold": 321,
-                "unsold_seats": 1226,
-                "occupancy_rate": "20.7%",
-                "total_revenue_hkd": 31020
+                "tickets_sold": 327,
+                "unsold_seats": 1220,
+                "occupancy_rate": "21.1%",
+                "total_revenue_hkd": 31580
             },
             "shows": [
                 {
@@ -108720,8 +109876,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 34,
-                    "avaliable": 85
+                    "sold": 35,
+                    "avaliable": 84
                 },
                 {
                     "id": 200153,
@@ -108850,8 +110006,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 52,
-                    "avaliable": 67
+                    "sold": 54,
+                    "avaliable": 65
                 },
                 {
                     "id": 200156,
@@ -109018,8 +110174,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 19,
-                    "avaliable": 100
+                    "sold": 21,
+                    "avaliable": 98
                 },
                 {
                     "id": 200160,
@@ -109152,8 +110308,8 @@
                         "parent": null
                     },
                     "note": null,
-                    "sold": 9,
-                    "avaliable": 110
+                    "sold": 10,
+                    "avaliable": 109
                 }
             ]
         },
@@ -109397,7 +110553,7 @@
                         },
                         "parent": null
                     },
-                    "note": "$a:1:props:children:props:shows:164:note",
+                    "note": "$a:1:props:children:props:shows:158:note",
                     "sold": 30,
                     "avaliable": 97
                 },
@@ -109441,7 +110597,7 @@
                         },
                         "parent": null
                     },
-                    "note": "$a:1:props:children:props:shows:164:note",
+                    "note": "$a:1:props:children:props:shows:158:note",
                     "sold": 10,
                     "avaliable": 117
                 },
@@ -109485,7 +110641,7 @@
                         },
                         "parent": null
                     },
-                    "note": "$a:1:props:children:props:shows:164:note",
+                    "note": "$a:1:props:children:props:shows:158:note",
                     "sold": 11,
                     "avaliable": 116
                 }
